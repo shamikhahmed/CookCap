@@ -1,27 +1,17 @@
 {
   "app": "CookCap",
   "version": "3.7.8",
-  "capturedAt": "2026-10-25T18:39:57.000Z",
+  "capturedAt": "2026-11-25T20:16:59.611Z",
+  "generated": "2026-11-25T20:16:59.616Z",
   "accent": "#8b4513",
   "schema": 2,
-  "note": "v4 gallery \u2014 Editorial night paper dark + light; same screen ids across schemes.",
+  "galleryRoot": "docs/gallery",
   "legacyGalleryRoot": "docs/gallery",
+  "note": "Perfection v4: Editorial night paper dark + light; viewer at /screen-gallery.html",
   "schemes": [
     "light",
     "dark"
   ],
-  "v3": {
-    "themesRequired": [
-      "light",
-      "dark"
-    ],
-    "devicesRequired": [
-      "iphone",
-      "ipad",
-      "mac"
-    ],
-    "darkShots": 38
-  },
   "shots": [
     {
       "id": "book-contents-demo",
@@ -32,7 +22,7 @@
       "device": "ipad",
       "file": "dark/ipad/book--contents--demo.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--contents--demo",
+      "caption": "Dark · book--contents--demo",
       "w": 2048,
       "h": 1536
     },
@@ -45,7 +35,7 @@
       "device": "ipad",
       "file": "dark/ipad/book--cover--demo.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--cover--demo",
+      "caption": "Dark · book--cover--demo",
       "w": 2048,
       "h": 1536
     },
@@ -58,7 +48,7 @@
       "device": "ipad",
       "file": "dark/ipad/book--recipe--demo.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--recipe--demo",
+      "caption": "Dark · book--recipe--demo",
       "w": 2048,
       "h": 1536
     },
@@ -71,7 +61,7 @@
       "device": "iphone",
       "file": "dark/iphone/book--chapter--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--chapter--default",
+      "caption": "Dark · book--chapter--default",
       "w": 780,
       "h": 1688
     },
@@ -84,7 +74,7 @@
       "device": "iphone",
       "file": "dark/iphone/book--contents--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--contents--default",
+      "caption": "Dark · book--contents--default",
       "w": 780,
       "h": 1688
     },
@@ -97,7 +87,7 @@
       "device": "iphone",
       "file": "dark/iphone/book--cover--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--cover--default",
+      "caption": "Dark · book--cover--default",
       "w": 780,
       "h": 1688
     },
@@ -110,7 +100,7 @@
       "device": "iphone",
       "file": "dark/iphone/book--family-friends--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--family-friends--default",
+      "caption": "Dark · book--family-friends--default",
       "w": 780,
       "h": 1688
     },
@@ -123,7 +113,7 @@
       "device": "iphone",
       "file": "dark/iphone/book--page-navigator--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--page-navigator--default",
+      "caption": "Dark · book--page-navigator--default",
       "w": 780,
       "h": 1688
     },
@@ -136,7 +126,7 @@
       "device": "iphone",
       "file": "dark/iphone/book--paper-tabs--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--paper-tabs--default",
+      "caption": "Dark · book--paper-tabs--default",
       "w": 780,
       "h": 1688
     },
@@ -149,7 +139,7 @@
       "device": "iphone",
       "file": "dark/iphone/book--title-page--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--title-page--default",
+      "caption": "Dark · book--title-page--default",
       "w": 780,
       "h": 1688
     },
@@ -162,7 +152,7 @@
       "device": "iphone",
       "file": "dark/iphone/cook--cooking-lenses--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 cook--cooking-lenses--default",
+      "caption": "Dark · cook--cooking-lenses--default",
       "w": 780,
       "h": 1688
     },
@@ -175,7 +165,7 @@
       "device": "iphone",
       "file": "dark/iphone/cook--cooking-mode--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 cook--cooking-mode--default",
+      "caption": "Dark · cook--cooking-mode--default",
       "w": 780,
       "h": 1688
     },
@@ -188,7 +178,7 @@
       "device": "iphone",
       "file": "dark/iphone/cook--plate-view--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 cook--plate-view--default",
+      "caption": "Dark · cook--plate-view--default",
       "w": 780,
       "h": 1688
     },
@@ -201,7 +191,7 @@
       "device": "iphone",
       "file": "dark/iphone/cook--recipe--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 cook--recipe--default",
+      "caption": "Dark · cook--recipe--default",
       "w": 780,
       "h": 1688
     },
@@ -214,7 +204,7 @@
       "device": "iphone",
       "file": "dark/iphone/family--profiles--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 family--profiles--default",
+      "caption": "Dark · family--profiles--default",
       "w": 780,
       "h": 1688
     },
@@ -227,7 +217,7 @@
       "device": "iphone",
       "file": "dark/iphone/find--search--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 find--search--default",
+      "caption": "Dark · find--search--default",
       "w": 780,
       "h": 1688
     },
@@ -240,7 +230,7 @@
       "device": "iphone",
       "file": "dark/iphone/plan--calendar--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 plan--calendar--default",
+      "caption": "Dark · plan--calendar--default",
       "w": 780,
       "h": 1688
     },
@@ -253,7 +243,7 @@
       "device": "iphone",
       "file": "dark/iphone/plan--meal-planner--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 plan--meal-planner--default",
+      "caption": "Dark · plan--meal-planner--default",
       "w": 780,
       "h": 1688
     },
@@ -266,7 +256,7 @@
       "device": "iphone",
       "file": "dark/iphone/plan--pantry--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 plan--pantry--default",
+      "caption": "Dark · plan--pantry--default",
       "w": 780,
       "h": 1688
     },
@@ -279,7 +269,7 @@
       "device": "iphone",
       "file": "dark/iphone/plan--shopping-list--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 shopping list",
+      "caption": "Dark · shopping list",
       "w": 780,
       "h": 1688
     },
@@ -292,7 +282,7 @@
       "device": "iphone",
       "file": "dark/iphone/you--appearance--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 you--appearance--default",
+      "caption": "Dark · you--appearance--default",
       "w": 780,
       "h": 1688
     },
@@ -305,7 +295,7 @@
       "device": "mac",
       "file": "dark/mac/book--chapter--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--chapter--default",
+      "caption": "Dark · book--chapter--default",
       "w": 1440,
       "h": 900
     },
@@ -318,7 +308,7 @@
       "device": "mac",
       "file": "dark/mac/book--contents--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--contents--default",
+      "caption": "Dark · book--contents--default",
       "w": 1440,
       "h": 900
     },
@@ -331,7 +321,7 @@
       "device": "mac",
       "file": "dark/mac/book--cover--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--cover--default",
+      "caption": "Dark · book--cover--default",
       "w": 1440,
       "h": 900
     },
@@ -344,7 +334,7 @@
       "device": "mac",
       "file": "dark/mac/book--family-friends--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--family-friends--default",
+      "caption": "Dark · book--family-friends--default",
       "w": 1440,
       "h": 900
     },
@@ -357,7 +347,7 @@
       "device": "mac",
       "file": "dark/mac/book--page-navigator--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--page-navigator--default",
+      "caption": "Dark · book--page-navigator--default",
       "w": 1440,
       "h": 900
     },
@@ -370,7 +360,7 @@
       "device": "mac",
       "file": "dark/mac/book--title-page--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--title-page--default",
+      "caption": "Dark · book--title-page--default",
       "w": 1440,
       "h": 900
     },
@@ -383,7 +373,7 @@
       "device": "mac",
       "file": "dark/mac/cook--cooking-lenses--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 cook--cooking-lenses--default",
+      "caption": "Dark · cook--cooking-lenses--default",
       "w": 1440,
       "h": 900
     },
@@ -396,7 +386,7 @@
       "device": "mac",
       "file": "dark/mac/cook--cooking-mode--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 cook--cooking-mode--default",
+      "caption": "Dark · cook--cooking-mode--default",
       "w": 1440,
       "h": 900
     },
@@ -409,7 +399,7 @@
       "device": "mac",
       "file": "dark/mac/cook--plate-view--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 cook--plate-view--default",
+      "caption": "Dark · cook--plate-view--default",
       "w": 1440,
       "h": 900
     },
@@ -422,7 +412,7 @@
       "device": "mac",
       "file": "dark/mac/cook--recipe--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 cook--recipe--default",
+      "caption": "Dark · cook--recipe--default",
       "w": 1440,
       "h": 900
     },
@@ -435,7 +425,7 @@
       "device": "mac",
       "file": "dark/mac/family--profiles--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 family--profiles--default",
+      "caption": "Dark · family--profiles--default",
       "w": 1440,
       "h": 900
     },
@@ -448,7 +438,7 @@
       "device": "mac",
       "file": "dark/mac/find--search--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 find--search--default",
+      "caption": "Dark · find--search--default",
       "w": 1440,
       "h": 900
     },
@@ -461,7 +451,7 @@
       "device": "mac",
       "file": "dark/mac/plan--calendar--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 plan--calendar--default",
+      "caption": "Dark · plan--calendar--default",
       "w": 1440,
       "h": 900
     },
@@ -474,7 +464,7 @@
       "device": "mac",
       "file": "dark/mac/plan--meal-planner--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 plan--meal-planner--default",
+      "caption": "Dark · plan--meal-planner--default",
       "w": 1440,
       "h": 900
     },
@@ -487,7 +477,7 @@
       "device": "mac",
       "file": "dark/mac/plan--pantry--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 plan--pantry--default",
+      "caption": "Dark · plan--pantry--default",
       "w": 1440,
       "h": 900
     },
@@ -500,7 +490,7 @@
       "device": "mac",
       "file": "dark/mac/plan--shopping-list--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 shopping list",
+      "caption": "Dark · shopping list",
       "w": 1440,
       "h": 900
     },
@@ -513,7 +503,7 @@
       "device": "mac",
       "file": "dark/mac/you--appearance--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 you--appearance--default",
+      "caption": "Dark · you--appearance--default",
       "w": 1440,
       "h": 900
     },
@@ -747,7 +737,7 @@
       "device": "iphone",
       "file": "light/iphone/plan--meal-planner--default.webp",
       "route": "book",
-      "caption": "Plan the week\u2019s meals.",
+      "caption": "Plan the week’s meals.",
       "w": 780,
       "h": 1688
     },
@@ -760,7 +750,7 @@
       "device": "iphone",
       "file": "light/iphone/plan--pantry--default.webp",
       "route": "book",
-      "caption": "What\u2019s already in your kitchen.",
+      "caption": "What’s already in your kitchen.",
       "w": 780,
       "h": 1688
     },
@@ -968,7 +958,7 @@
       "device": "mac",
       "file": "light/mac/plan--meal-planner--default.webp",
       "route": "book",
-      "caption": "Plan the week\u2019s meals.",
+      "caption": "Plan the week’s meals.",
       "w": 1440,
       "h": 900
     },
@@ -981,7 +971,7 @@
       "device": "mac",
       "file": "light/mac/plan--pantry--default.webp",
       "route": "book",
-      "caption": "What\u2019s already in your kitchen.",
+      "caption": "What’s already in your kitchen.",
       "w": 1440,
       "h": 900
     },
@@ -1020,7 +1010,7 @@
       "device": "ipad",
       "file": "light/ipad/book--chapter--default.webp",
       "route": "book",
-      "caption": "Light \u00b7 book--chapter--default",
+      "caption": "Light · book--chapter--default",
       "w": 780,
       "h": 1688
     },
@@ -1033,7 +1023,7 @@
       "device": "ipad",
       "file": "light/ipad/book--contents--default.webp",
       "route": "book",
-      "caption": "Light \u00b7 book--contents--default",
+      "caption": "Light · book--contents--default",
       "w": 2360,
       "h": 1640
     },
@@ -1046,7 +1036,7 @@
       "device": "ipad",
       "file": "light/ipad/book--cover--default.webp",
       "route": "book",
-      "caption": "Light \u00b7 book--cover--default",
+      "caption": "Light · book--cover--default",
       "w": 2360,
       "h": 1640
     },
@@ -1059,7 +1049,7 @@
       "device": "ipad",
       "file": "light/ipad/book--family-friends--default.webp",
       "route": "book",
-      "caption": "Light \u00b7 book--family-friends--default",
+      "caption": "Light · book--family-friends--default",
       "w": 780,
       "h": 1688
     },
@@ -1072,7 +1062,7 @@
       "device": "ipad",
       "file": "light/ipad/book--page-navigator--default.webp",
       "route": "book",
-      "caption": "Light \u00b7 book--page-navigator--default",
+      "caption": "Light · book--page-navigator--default",
       "w": 780,
       "h": 1688
     },
@@ -1085,7 +1075,7 @@
       "device": "ipad",
       "file": "light/ipad/book--paper-tabs--default.webp",
       "route": "book",
-      "caption": "Light \u00b7 book--paper-tabs--default",
+      "caption": "Light · book--paper-tabs--default",
       "w": 780,
       "h": 1688
     },
@@ -1098,7 +1088,7 @@
       "device": "ipad",
       "file": "light/ipad/book--title-page--default.webp",
       "route": "book",
-      "caption": "Light \u00b7 book--title-page--default",
+      "caption": "Light · book--title-page--default",
       "w": 780,
       "h": 1688
     },
@@ -1111,7 +1101,7 @@
       "device": "ipad",
       "file": "light/ipad/cook--cooking-lenses--default.webp",
       "route": "cook",
-      "caption": "Light \u00b7 cook--cooking-lenses--default",
+      "caption": "Light · cook--cooking-lenses--default",
       "w": 780,
       "h": 1688
     },
@@ -1124,7 +1114,7 @@
       "device": "ipad",
       "file": "light/ipad/cook--cooking-mode--default.webp",
       "route": "cook",
-      "caption": "Light \u00b7 cook--cooking-mode--default",
+      "caption": "Light · cook--cooking-mode--default",
       "w": 780,
       "h": 1688
     },
@@ -1137,7 +1127,7 @@
       "device": "ipad",
       "file": "light/ipad/cook--plate-view--default.webp",
       "route": "cook",
-      "caption": "Light \u00b7 cook--plate-view--default",
+      "caption": "Light · cook--plate-view--default",
       "w": 780,
       "h": 1688
     },
@@ -1150,7 +1140,7 @@
       "device": "ipad",
       "file": "light/ipad/cook--recipe--default.webp",
       "route": "cook",
-      "caption": "Light \u00b7 cook--recipe--default",
+      "caption": "Light · cook--recipe--default",
       "w": 2360,
       "h": 1640
     },
@@ -1163,7 +1153,7 @@
       "device": "ipad",
       "file": "light/ipad/family--profiles--default.webp",
       "route": "family",
-      "caption": "Light \u00b7 family--profiles--default",
+      "caption": "Light · family--profiles--default",
       "w": 780,
       "h": 1688
     },
@@ -1176,7 +1166,7 @@
       "device": "ipad",
       "file": "light/ipad/find--search--default.webp",
       "route": "find",
-      "caption": "Light \u00b7 find--search--default",
+      "caption": "Light · find--search--default",
       "w": 780,
       "h": 1688
     },
@@ -1189,7 +1179,7 @@
       "device": "ipad",
       "file": "light/ipad/plan--calendar--default.webp",
       "route": "plan",
-      "caption": "Light \u00b7 plan--calendar--default",
+      "caption": "Light · plan--calendar--default",
       "w": 780,
       "h": 1688
     },
@@ -1202,7 +1192,7 @@
       "device": "ipad",
       "file": "light/ipad/plan--meal-planner--default.webp",
       "route": "plan",
-      "caption": "Light \u00b7 plan--meal-planner--default",
+      "caption": "Light · plan--meal-planner--default",
       "w": 780,
       "h": 1688
     },
@@ -1215,7 +1205,7 @@
       "device": "ipad",
       "file": "light/ipad/plan--pantry--default.webp",
       "route": "plan",
-      "caption": "Light \u00b7 plan--pantry--default",
+      "caption": "Light · plan--pantry--default",
       "w": 780,
       "h": 1688
     },
@@ -1228,7 +1218,7 @@
       "device": "ipad",
       "file": "light/ipad/plan--shopping-list--default.webp",
       "route": "plan",
-      "caption": "Light \u00b7 plan--shopping-list--default",
+      "caption": "Light · plan--shopping-list--default",
       "w": 780,
       "h": 1688
     },
@@ -1241,7 +1231,7 @@
       "device": "ipad",
       "file": "light/ipad/you--appearance--default.webp",
       "route": "you",
-      "caption": "Light \u00b7 you--appearance--default",
+      "caption": "Light · you--appearance--default",
       "w": 780,
       "h": 1688
     },
@@ -1254,7 +1244,7 @@
       "device": "mac",
       "file": "light/mac/book--paper-tabs--default.webp",
       "route": "book",
-      "caption": "Light \u00b7 book--paper-tabs--default",
+      "caption": "Light · book--paper-tabs--default",
       "w": 780,
       "h": 1688
     },
@@ -1267,7 +1257,7 @@
       "device": "ipad",
       "file": "dark/ipad/book--chapter--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--chapter--default",
+      "caption": "Dark · book--chapter--default",
       "w": 780,
       "h": 1688
     },
@@ -1280,7 +1270,7 @@
       "device": "ipad",
       "file": "dark/ipad/book--contents--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--contents--default",
+      "caption": "Dark · book--contents--default",
       "w": 2048,
       "h": 1536
     },
@@ -1293,7 +1283,7 @@
       "device": "ipad",
       "file": "dark/ipad/book--cover--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--cover--default",
+      "caption": "Dark · book--cover--default",
       "w": 2048,
       "h": 1536
     },
@@ -1306,7 +1296,7 @@
       "device": "ipad",
       "file": "dark/ipad/book--family-friends--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--family-friends--default",
+      "caption": "Dark · book--family-friends--default",
       "w": 780,
       "h": 1688
     },
@@ -1319,7 +1309,7 @@
       "device": "ipad",
       "file": "dark/ipad/book--page-navigator--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--page-navigator--default",
+      "caption": "Dark · book--page-navigator--default",
       "w": 780,
       "h": 1688
     },
@@ -1332,7 +1322,7 @@
       "device": "ipad",
       "file": "dark/ipad/book--paper-tabs--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--paper-tabs--default",
+      "caption": "Dark · book--paper-tabs--default",
       "w": 780,
       "h": 1688
     },
@@ -1345,7 +1335,7 @@
       "device": "ipad",
       "file": "dark/ipad/book--title-page--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--title-page--default",
+      "caption": "Dark · book--title-page--default",
       "w": 780,
       "h": 1688
     },
@@ -1358,7 +1348,7 @@
       "device": "ipad",
       "file": "dark/ipad/cook--cooking-lenses--default.webp",
       "route": "cook",
-      "caption": "Dark \u00b7 cook--cooking-lenses--default",
+      "caption": "Dark · cook--cooking-lenses--default",
       "w": 780,
       "h": 1688
     },
@@ -1371,7 +1361,7 @@
       "device": "ipad",
       "file": "dark/ipad/cook--cooking-mode--default.webp",
       "route": "cook",
-      "caption": "Dark \u00b7 cook--cooking-mode--default",
+      "caption": "Dark · cook--cooking-mode--default",
       "w": 780,
       "h": 1688
     },
@@ -1384,7 +1374,7 @@
       "device": "ipad",
       "file": "dark/ipad/cook--plate-view--default.webp",
       "route": "cook",
-      "caption": "Dark \u00b7 cook--plate-view--default",
+      "caption": "Dark · cook--plate-view--default",
       "w": 780,
       "h": 1688
     },
@@ -1397,7 +1387,7 @@
       "device": "ipad",
       "file": "dark/ipad/cook--recipe--default.webp",
       "route": "cook",
-      "caption": "Dark \u00b7 cook--recipe--default",
+      "caption": "Dark · cook--recipe--default",
       "w": 2048,
       "h": 1536
     },
@@ -1410,7 +1400,7 @@
       "device": "ipad",
       "file": "dark/ipad/family--profiles--default.webp",
       "route": "family",
-      "caption": "Dark \u00b7 family--profiles--default",
+      "caption": "Dark · family--profiles--default",
       "w": 780,
       "h": 1688
     },
@@ -1423,7 +1413,7 @@
       "device": "ipad",
       "file": "dark/ipad/find--search--default.webp",
       "route": "find",
-      "caption": "Dark \u00b7 find--search--default",
+      "caption": "Dark · find--search--default",
       "w": 780,
       "h": 1688
     },
@@ -1436,7 +1426,7 @@
       "device": "ipad",
       "file": "dark/ipad/plan--calendar--default.webp",
       "route": "plan",
-      "caption": "Dark \u00b7 plan--calendar--default",
+      "caption": "Dark · plan--calendar--default",
       "w": 780,
       "h": 1688
     },
@@ -1449,7 +1439,7 @@
       "device": "ipad",
       "file": "dark/ipad/plan--meal-planner--default.webp",
       "route": "plan",
-      "caption": "Dark \u00b7 plan--meal-planner--default",
+      "caption": "Dark · plan--meal-planner--default",
       "w": 780,
       "h": 1688
     },
@@ -1462,7 +1452,7 @@
       "device": "ipad",
       "file": "dark/ipad/plan--pantry--default.webp",
       "route": "plan",
-      "caption": "Dark \u00b7 plan--pantry--default",
+      "caption": "Dark · plan--pantry--default",
       "w": 780,
       "h": 1688
     },
@@ -1475,7 +1465,7 @@
       "device": "ipad",
       "file": "dark/ipad/plan--shopping-list--default.webp",
       "route": "plan",
-      "caption": "Dark \u00b7 plan--shopping-list--default",
+      "caption": "Dark · plan--shopping-list--default",
       "w": 780,
       "h": 1688
     },
@@ -1488,7 +1478,7 @@
       "device": "ipad",
       "file": "dark/ipad/you--appearance--default.webp",
       "route": "you",
-      "caption": "Dark \u00b7 you--appearance--default",
+      "caption": "Dark · you--appearance--default",
       "w": 780,
       "h": 1688
     },
@@ -1501,7 +1491,7 @@
       "device": "mac",
       "file": "dark/mac/book--paper-tabs--default.webp",
       "route": "book",
-      "caption": "Dark \u00b7 book--paper-tabs--default",
+      "caption": "Dark · book--paper-tabs--default",
       "w": 780,
       "h": 1688
     }
@@ -2078,6 +2068,136 @@
       "path": "docs/gallery/dark/desktop/05-recipe.png"
     },
     {
+      "file": "dark/desktop/06-cook-mode.png",
+      "theme": "dark",
+      "viewport": "desktop",
+      "section": "06-cook-mode",
+      "screenId": "06-cook-mode",
+      "label": "cook-mode",
+      "route": "book",
+      "path": "docs/gallery/dark/desktop/06-cook-mode.png"
+    },
+    {
+      "file": "dark/desktop/07-search.png",
+      "theme": "dark",
+      "viewport": "desktop",
+      "section": "07-search",
+      "screenId": "07-search",
+      "label": "search",
+      "route": "book",
+      "path": "docs/gallery/dark/desktop/07-search.png"
+    },
+    {
+      "file": "dark/desktop/08-shopping.png",
+      "theme": "dark",
+      "viewport": "desktop",
+      "section": "08-shopping",
+      "screenId": "08-shopping",
+      "label": "shopping",
+      "route": "book",
+      "path": "docs/gallery/dark/desktop/08-shopping.png"
+    },
+    {
+      "file": "dark/desktop/09-meal-planner.png",
+      "theme": "dark",
+      "viewport": "desktop",
+      "section": "09-meal-planner",
+      "screenId": "09-meal-planner",
+      "label": "meal-planner",
+      "route": "book",
+      "path": "docs/gallery/dark/desktop/09-meal-planner.png"
+    },
+    {
+      "file": "dark/desktop/10-recipe-dark.png",
+      "theme": "dark",
+      "viewport": "desktop",
+      "section": "10-recipe-dark",
+      "screenId": "10-recipe-dark",
+      "label": "recipe-dark",
+      "route": "book",
+      "path": "docs/gallery/dark/desktop/10-recipe-dark.png"
+    },
+    {
+      "file": "dark/desktop/11-chapter.png",
+      "theme": "dark",
+      "viewport": "desktop",
+      "section": "11-chapter",
+      "screenId": "11-chapter",
+      "label": "chapter",
+      "route": "book",
+      "path": "docs/gallery/dark/desktop/11-chapter.png"
+    },
+    {
+      "file": "dark/desktop/13-mode-chooser.png",
+      "theme": "dark",
+      "viewport": "desktop",
+      "section": "13-mode-chooser",
+      "screenId": "13-mode-chooser",
+      "label": "mode-chooser",
+      "route": "book",
+      "path": "docs/gallery/dark/desktop/13-mode-chooser.png"
+    },
+    {
+      "file": "dark/desktop/14-profiles.png",
+      "theme": "dark",
+      "viewport": "desktop",
+      "section": "14-profiles",
+      "screenId": "14-profiles",
+      "label": "profiles",
+      "route": "book",
+      "path": "docs/gallery/dark/desktop/14-profiles.png"
+    },
+    {
+      "file": "dark/desktop/15-calendar.png",
+      "theme": "dark",
+      "viewport": "desktop",
+      "section": "15-calendar",
+      "screenId": "15-calendar",
+      "label": "calendar",
+      "route": "book",
+      "path": "docs/gallery/dark/desktop/15-calendar.png"
+    },
+    {
+      "file": "dark/desktop/16-pantry.png",
+      "theme": "dark",
+      "viewport": "desktop",
+      "section": "16-pantry",
+      "screenId": "16-pantry",
+      "label": "pantry",
+      "route": "book",
+      "path": "docs/gallery/dark/desktop/16-pantry.png"
+    },
+    {
+      "file": "dark/desktop/17-recipe-plate.png",
+      "theme": "dark",
+      "viewport": "desktop",
+      "section": "17-recipe-plate",
+      "screenId": "17-recipe-plate",
+      "label": "recipe-plate",
+      "route": "book",
+      "path": "docs/gallery/dark/desktop/17-recipe-plate.png"
+    },
+    {
+      "file": "dark/desktop/18-appearance.png",
+      "theme": "dark",
+      "viewport": "desktop",
+      "section": "18-appearance",
+      "screenId": "18-appearance",
+      "label": "appearance",
+      "route": "book",
+      "path": "docs/gallery/dark/desktop/18-appearance.png"
+    },
+    {
+      "file": "dark/desktop/19-page-nav.png",
+      "theme": "dark",
+      "viewport": "desktop",
+      "section": "19-page-nav",
+      "screenId": "19-page-nav",
+      "label": "page-nav",
+      "route": "book",
+      "path": "docs/gallery/dark/desktop/19-page-nav.png"
+    },
+    {
       "file": "dark/mobile/01-cover.png",
       "theme": "dark",
       "viewport": "mobile",
@@ -2116,6 +2236,169 @@
       "label": "contents",
       "route": "book",
       "path": "docs/gallery/dark/mobile/04-contents.png"
+    },
+    {
+      "file": "dark/mobile/05-recipe.png",
+      "theme": "dark",
+      "viewport": "mobile",
+      "section": "05-recipe",
+      "screenId": "05-recipe",
+      "label": "recipe",
+      "route": "book",
+      "path": "docs/gallery/dark/mobile/05-recipe.png"
+    },
+    {
+      "file": "dark/mobile/06-cook-mode.png",
+      "theme": "dark",
+      "viewport": "mobile",
+      "section": "06-cook-mode",
+      "screenId": "06-cook-mode",
+      "label": "cook-mode",
+      "route": "book",
+      "path": "docs/gallery/dark/mobile/06-cook-mode.png"
+    },
+    {
+      "file": "dark/mobile/07-search.png",
+      "theme": "dark",
+      "viewport": "mobile",
+      "section": "07-search",
+      "screenId": "07-search",
+      "label": "search",
+      "route": "book",
+      "path": "docs/gallery/dark/mobile/07-search.png"
+    },
+    {
+      "file": "dark/mobile/08-shopping.png",
+      "theme": "dark",
+      "viewport": "mobile",
+      "section": "08-shopping",
+      "screenId": "08-shopping",
+      "label": "shopping",
+      "route": "book",
+      "path": "docs/gallery/dark/mobile/08-shopping.png"
+    },
+    {
+      "file": "dark/mobile/09-meal-planner.png",
+      "theme": "dark",
+      "viewport": "mobile",
+      "section": "09-meal-planner",
+      "screenId": "09-meal-planner",
+      "label": "meal-planner",
+      "route": "book",
+      "path": "docs/gallery/dark/mobile/09-meal-planner.png"
+    },
+    {
+      "file": "dark/mobile/10-recipe-dark.png",
+      "theme": "dark",
+      "viewport": "mobile",
+      "section": "10-recipe-dark",
+      "screenId": "10-recipe-dark",
+      "label": "recipe-dark",
+      "route": "book",
+      "path": "docs/gallery/dark/mobile/10-recipe-dark.png"
+    },
+    {
+      "file": "dark/mobile/11-chapter.png",
+      "theme": "dark",
+      "viewport": "mobile",
+      "section": "11-chapter",
+      "screenId": "11-chapter",
+      "label": "chapter",
+      "route": "book",
+      "path": "docs/gallery/dark/mobile/11-chapter.png"
+    },
+    {
+      "file": "dark/mobile/12-tabs-sheet.png",
+      "theme": "dark",
+      "viewport": "mobile",
+      "section": "12-tabs-sheet",
+      "screenId": "12-tabs-sheet",
+      "label": "tabs-sheet",
+      "route": "book",
+      "path": "docs/gallery/dark/mobile/12-tabs-sheet.png"
+    },
+    {
+      "file": "dark/mobile/13-mode-chooser.png",
+      "theme": "dark",
+      "viewport": "mobile",
+      "section": "13-mode-chooser",
+      "screenId": "13-mode-chooser",
+      "label": "mode-chooser",
+      "route": "book",
+      "path": "docs/gallery/dark/mobile/13-mode-chooser.png"
+    },
+    {
+      "file": "dark/mobile/14-profiles.png",
+      "theme": "dark",
+      "viewport": "mobile",
+      "section": "14-profiles",
+      "screenId": "14-profiles",
+      "label": "profiles",
+      "route": "book",
+      "path": "docs/gallery/dark/mobile/14-profiles.png"
+    },
+    {
+      "file": "dark/mobile/15-calendar.png",
+      "theme": "dark",
+      "viewport": "mobile",
+      "section": "15-calendar",
+      "screenId": "15-calendar",
+      "label": "calendar",
+      "route": "book",
+      "path": "docs/gallery/dark/mobile/15-calendar.png"
+    },
+    {
+      "file": "dark/mobile/16-pantry.png",
+      "theme": "dark",
+      "viewport": "mobile",
+      "section": "16-pantry",
+      "screenId": "16-pantry",
+      "label": "pantry",
+      "route": "book",
+      "path": "docs/gallery/dark/mobile/16-pantry.png"
+    },
+    {
+      "file": "dark/mobile/17-recipe-plate.png",
+      "theme": "dark",
+      "viewport": "mobile",
+      "section": "17-recipe-plate",
+      "screenId": "17-recipe-plate",
+      "label": "recipe-plate",
+      "route": "book",
+      "path": "docs/gallery/dark/mobile/17-recipe-plate.png"
+    },
+    {
+      "file": "dark/mobile/18-appearance.png",
+      "theme": "dark",
+      "viewport": "mobile",
+      "section": "18-appearance",
+      "screenId": "18-appearance",
+      "label": "appearance",
+      "route": "book",
+      "path": "docs/gallery/dark/mobile/18-appearance.png"
+    },
+    {
+      "file": "dark/mobile/19-page-nav.png",
+      "theme": "dark",
+      "viewport": "mobile",
+      "section": "19-page-nav",
+      "screenId": "19-page-nav",
+      "label": "page-nav",
+      "route": "book",
+      "path": "docs/gallery/dark/mobile/19-page-nav.png"
     }
-  ]
+  ],
+  "v3": {
+    "themesRequired": [
+      "light",
+      "dark"
+    ],
+    "devicesRequired": [
+      "iphone",
+      "ipad",
+      "mac"
+    ],
+    "darkShots": 57,
+    "note": "CK-V3-5 / v4 Editorial night paper dark gallery"
+  }
 }

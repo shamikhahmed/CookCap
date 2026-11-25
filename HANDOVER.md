@@ -82,3 +82,6 @@ local-only · offline-first · honest heroes · no fake AI · book-first · Warm
 ## Motion contract (2026-11-26)
 
 - Motion contract: this app does **not** vendor Cap design-system CSS; fleet source of truth is `Cap-Apps/capricorn-tooling/shared/design-system/MOTION.md` (`--cap-dur-*`, app-shell instant reveals via `data-cap-app="1"`).
+
+## Gallery (2026-11-26)
+- Wave 2 real Playwright gallery regen — 89 shots (37 dark) via python http.server :3456. Manifest: docs/screenshots/gallery/gallery-manifest.json.
