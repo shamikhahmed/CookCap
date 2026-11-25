@@ -78,3 +78,7 @@ bash qa/marketing/capture.sh
 ## Guardrails
 
 local-only · offline-first · honest heroes · no fake AI · book-first · WarmLeafPool · hero lock · never “Family Cooks”
+
+## Motion contract (2026-11-26)
+
+- Motion contract: this app does **not** vendor Cap design-system CSS; fleet source of truth is `Cap-Apps/capricorn-tooling/shared/design-system/MOTION.md` (`--cap-dur-*`, app-shell instant reveals via `data-cap-app="1"`).

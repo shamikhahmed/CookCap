@@ -2,6 +2,7 @@
   "name": "CookCap",
   "version": "3.7.8",
   "swCache": "cookcap-v378",
-  "updated": "2026-10-25",
-  "notes": "Offline shell precaches JS/CSS; sheets above page bar; cover AA"
+  "updated": "2026-11-26",
+  "notes": "Offline shell precaches JS/CSS; sheets above page bar; cover AA",
+  "motionContract": "capricorn-tooling/shared/design-system/MOTION.md (shared; not vendored)"
 }
