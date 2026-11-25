@@ -2,6 +2,11 @@
 
 - Motion contract: this app does **not** vendor Cap design-system CSS; fleet source of truth is `Cap-Apps/capricorn-tooling/shared/design-system/MOTION.md` (`--cap-dur-*`, app-shell instant reveals via `data-cap-app="1"`).
 
+## Gallery regen — 2026-11-26 (Wave 2)
+
+- Real Playwright capture via `npm run gallery` (static `out/` on :3456) — **234** PNGs under `docs/gallery/` (89 indexed shots / 37 dark in manifest).
+- Manifest `capturedAt` **2026-11-25T20:16:59.611Z** → `docs/screenshots/gallery/gallery-manifest.json`.
+
 ## [Unreleased]
 
 ## [3.7.8] — 2026-10-25

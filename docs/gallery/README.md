@@ -1,6 +1,6 @@
 # CookCap — Screen gallery
 
-Version **3.4.1**. Regen: `GALLERY_URL=http://127.0.0.1:3456/CookCap npm run gallery`.
+Version **3.7.8**. Wave 2 capture **2026-11-25T20:16:59.611Z** (234 PNGs / 89 shots). Regen: `GALLERY_URL=http://127.0.0.1:3456 npm run gallery` after `npm run build` + static serve of `out/`.
 
 Demo edition: **Ayesha**. Recipes: **790** (family + world table; hero-only).
 
