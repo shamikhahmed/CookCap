@@ -37,6 +37,36 @@ export function Splash() {
     }
   }, [started]);
 
+  const dismissSplash = useCallback(() => {
+    try {
+      sessionStorage.setItem('cookcap-splash-seen', '1');
+    } catch {
+      /* ignore */
+    }
+    setShow(false);
+    markReady();
+  }, [markReady]);
+
+  useEffect(() => {
+    try {
+      if (sessionStorage.getItem('cookcap-splash-seen') === '1') {
+        dismissSplash();
+      }
+    } catch {
+      /* ignore */
+    }
+  }, [dismissSplash]);
+
+  useEffect(() => {
+    if (!show) return;
+    window.addEventListener('pointerdown', dismissSplash, { passive: true });
+    window.addEventListener('keydown', dismissSplash);
+    return () => {
+      window.removeEventListener('pointerdown', dismissSplash);
+      window.removeEventListener('keydown', dismissSplash);
+    };
+  }, [show, dismissSplash]);
+
   useEffect(() => {
     if (!ready || !editionReady) return;
     const exitMs = reduce ? 80 : EXIT_MS;
@@ -45,20 +75,14 @@ export function Splash() {
     const hold = reduce ? 0 : Math.max(0, Math.min(MIN_HOLD_MS, holdBudget) - elapsed);
 
     // The book is rendered behind the splash once the store is ready — signal then, not after the fade
-    const hideTimer = window.setTimeout(() => {
-      setShow(false);
-      markReady();
-    }, hold);
-    const hardTimer = window.setTimeout(() => {
-      setShow(false);
-      markReady();
-    }, MAX_AFTER_READY_MS);
+    const hideTimer = window.setTimeout(dismissSplash, hold);
+    const hardTimer = window.setTimeout(dismissSplash, MAX_AFTER_READY_MS);
 
     return () => {
       window.clearTimeout(hideTimer);
       window.clearTimeout(hardTimer);
     };
-  }, [ready, editionReady, started, reduce, markReady]);
+  }, [ready, editionReady, started, reduce, dismissSplash]);
 
   return (
     <AnimatePresence onExitComplete={markReady}>

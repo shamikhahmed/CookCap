@@ -3,10 +3,12 @@
  * Prefer these over per-file cubic-bezier. Aligns with docs/animation-bible.md.
  */
 
+import { CapEase } from './cap-motion';
+
 /** --e-soft */
-export const EASE_OUT_SOFT = [0.22, 1, 0.36, 1] as const;
+export const EASE_OUT_SOFT = CapEase.base;
 /** --e-inout */
-export const EASE_IN_OUT_SOFT = [0.65, 0, 0.35, 1] as const;
+export const EASE_IN_OUT_SOFT = CapEase.inOut;
 /** --e-wood-out — drawer glide */
 export const EASE_WOOD_OUT = [0.16, 0.84, 0.3, 1] as const;
 /** --e-wood-in — drawer push */
@@ -14,7 +16,7 @@ export const EASE_WOOD_IN = [0.5, 0, 0.75, 0.2] as const;
 /** --e-page — paper snap */
 export const EASE_PAGE = [0.36, 0.66, 0.04, 1] as const;
 /** --ease-spring — micro pop only (heart / star / badge) */
-export const EASE_SPRING = [0.34, 1.56, 0.64, 1] as const;
+export const EASE_SPRING = CapEase.spring;
 
 export const DUR_MICRO = 0.18;
 export const DUR_UI = 0.28;

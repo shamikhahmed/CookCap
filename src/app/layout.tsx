@@ -90,7 +90,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInit }} />
       </head>
-      <body>
+      <body data-cap-app="1">
         <AppStore>{children}</AppStore>
         <ServiceWorker />
         <ChunkRecovery />

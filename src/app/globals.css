@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@import './cap-motion-tokens.css';
 @import './tokens.css';
 /* HIG tokens: unlayered, render-blocking — must win over legacy resets. */
 @import '../design/tokens.css';
