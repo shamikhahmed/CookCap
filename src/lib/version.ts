@@ -1,5 +1,5 @@
 /** Single source for About + UI chrome (keep in sync with VERSION.json / SW). */
-export const APP_VERSION = '3.8.0';
+export const APP_VERSION = '3.8.1';
 /** Must match `const VERSION` in public/sw.js (not the file header comment). */
 export const SW_CACHE = 'cookcap-v379';
 export const PRODUCT_TAGLINE =

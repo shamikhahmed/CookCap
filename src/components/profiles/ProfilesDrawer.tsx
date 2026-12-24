@@ -544,7 +544,7 @@ export function ProfilesDrawer({ open, onClose }: { open: boolean; onClose: () =
                         Cooking for
                       </h3>
                       <p className="mt-1 text-xs text-[color:var(--color-ink-soft)]">
-                        Mother mode allergen checks. Empty = active profile only.
+                        Tick everyone at the table. Recipes warn you about anything they avoid.
                       </p>
                       <ul className="mt-2 space-y-1">
                         {profiles.map((p) => {

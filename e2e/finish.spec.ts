@@ -53,3 +53,31 @@ test.describe('CookCap finish journeys', () => {
     }
   });
 });
+
+test('a recipe someone must avoid says so before anything else', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('cookcap-owner', 'Ayesha');
+    localStorage.setItem('cookcap-onboarded', '1');
+    localStorage.setItem('cookcap-splash-seen', '1');
+  });
+  const open = async () => {
+    await page.goto('/?recipe=butter-chicken&for=Ayesha');
+    await page.getByRole('button', { name: 'Start cooking' }).filter({ visible: true }).first().waitFor({ timeout: 60_000 });
+    await page.getByRole('button', { name: 'Got it' }).click({ timeout: 1500 }).catch(() => undefined);
+  };
+  await open();
+  const direct = page.getByRole('button', { name: /^(Open profiles|Profiles —)/ }).filter({ visible: true });
+  if (await direct.count()) await direct.first().click();
+  else {
+    await page.getByRole('button', { name: 'More', exact: true }).first().click();
+    await page.getByRole('menuitem', { name: /Profiles/i }).click();
+  }
+  await page.getByRole('button', { name: '+ Add profile' }).click();
+  await page.getByRole('dialog').getByRole('textbox').first().fill('Sara');
+  await page.getByRole('button', { name: /^dairy$/i }).click();
+  await page.getByRole('button', { name: 'Save profile' }).click();
+  await page.waitForTimeout(500);
+  await open();
+  const warning = page.getByRole('alert').filter({ hasText: 'Not safe for Sara' }).filter({ visible: true }).first();
+  await expect(warning).toBeInViewport();
+});

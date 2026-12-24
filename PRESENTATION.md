@@ -1,6 +1,6 @@
 # CookCap — Presentation
 
-**v3.8.0** · https://shamikhahmed.github.io/CookCap/ · Deck: [`public/presentation.html`](public/presentation.html)
+**v3.8.1** · https://shamikhahmed.github.io/CookCap/ · Deck: [`public/presentation.html`](public/presentation.html)
 
 ## Pitch
 
@@ -16,7 +16,7 @@ CookCap opens like a hardcover on a **wooden table**. Name the book in a 3D dres
 
 ## Status
 
-**v3.8.0** = SW `clients.claim()` on activate (offline shell) · marketing site refresh · SW `cookcap-v379`.  
+**v3.8.1** = SW `clients.claim()` on activate (offline shell) · marketing site refresh · SW `cookcap-v379`.  
 **v3.7.7** = offline precache HTML/JS/CSS · sheet/page-bar stacking · cover AA.  
 **v3.7.6** = Editorial night paper + HIG contrast · SW `cookcap-v376`.  
 **v3.7.5** = HIG 3 design system · copper tint · glass page bar.

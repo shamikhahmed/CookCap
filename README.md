@@ -2,7 +2,7 @@
 
 Cap-family offline-first cookbook PWA. Name your book → **`{Name} Cooks`**.
 
-**Live:** https://shamikhahmed.github.io/CookCap/ · **v3.8.0** (HIG 3 chrome + offline shell + AA cover)
+**Live:** https://shamikhahmed.github.io/CookCap/ · **v3.8.1** (HIG 3 chrome + offline shell + AA cover)
 
 ## Features
 

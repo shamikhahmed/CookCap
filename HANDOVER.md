@@ -1,6 +1,6 @@
 # CookCap — Handover
 
-Heirloom family cookbook PWA (Cap family). Version **3.8.0**.
+Heirloom family cookbook PWA (Cap family). Version **3.8.1**.
 
 ## Live
 

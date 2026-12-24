@@ -16,7 +16,8 @@ import { LogMealDialog } from '@/components/profiles/LogMealDialog';
 import { Icon } from '@/components/ui/Icon';
 import { formatCost, estCostPkr } from '@/lib/cost/ingredient-cost';
 import { applyHealthier, hasHealthierSwaps } from '@/lib/profiles/nutrition';
-import { ALLERGEN_NOTICE, allergenHits } from '@/lib/recipes/allergens';
+import { AllergyWarning } from '@/components/book/AllergyWarning';
+import { ALLERGEN_NOTICE } from '@/lib/recipes/allergens';
 import { getImage } from '@/lib/recipes/images';
 import { storyByline } from '@/lib/edition';
 import { RECIPES } from '@/lib/recipes/data';
@@ -94,9 +95,6 @@ function RecipeContent({ recipe, prefetch = false }: { recipe: Recipe; prefetch?
     mode,
     healthierOn,
     setHealthierOn,
-    cookingForIds,
-    profiles,
-    activeProfile,
     currency,
     reportStorageError,
     customs,
@@ -196,20 +194,6 @@ function RecipeContent({ recipe, prefetch = false }: { recipe: Recipe; prefetch?
     mode !== 'reader' && hasHealthierSwaps(recipe)
       ? applyHealthier(recipe.nutrition, recipe.healthierSwaps)
       : null;
-
-  /** Everyone being cooked for, else the active profile. Warns in every mode. */
-  const allergenTargetIds =
-    mode === 'mother' && cookingForIds.length > 0
-      ? [...new Set([...cookingForIds, ...(activeProfile ? [activeProfile.id] : [])])]
-      : activeProfile
-        ? [activeProfile.id]
-        : [];
-  const personAllergenHits = allergenTargetIds.flatMap((id) => {
-    const p = profiles.find((x) => x.id === id);
-    if (!p) return [];
-    const hits = allergenHits(p.avoid, recipe.allergens);
-    return hits.length ? [{ name: p.name, allergens: hits }] : [];
-  });
 
   const recipeCost =
     mode === 'budget' ? formatCost(estCostPkr(recipe), currency) : null;
@@ -398,6 +382,7 @@ function RecipeContent({ recipe, prefetch = false }: { recipe: Recipe; prefetch?
         <p className="font-serif text-lg italic leading-relaxed text-[color:var(--color-ink-soft)] text-balance">
           {recipe.tagline}
         </p>
+        <AllergyWarning recipe={recipe} className="mt-4" />
         {!bodyReady ? (
           <p className="mt-6 text-base text-[color:var(--color-ink-faint)]">Opening recipe…</p>
         ) : (
@@ -540,30 +525,6 @@ function RecipeContent({ recipe, prefetch = false }: { recipe: Recipe; prefetch?
 
         {!isTip && (
           <p className="mt-2 text-sm text-[color:var(--color-ink-soft)]">{ALLERGEN_NOTICE}</p>
-        )}
-
-        {personAllergenHits.length > 0 && (
-          <div
-            className="mt-3 rounded-md border-l-4 p-3 text-base text-[color:var(--color-ink-soft)]"
-            style={{
-              background:
-                'color-mix(in srgb, var(--color-danger) 10%, var(--color-paper))',
-              borderColor: 'var(--color-danger)',
-            }}
-            role="alert"
-          >
-            <div className="mb-1 font-semibold text-[color:var(--color-ink)]">
-              Allergen watch
-            </div>
-            <ul className="space-y-0.5">
-              {personAllergenHits.map((hit) => (
-                <li key={hit.name}>
-                  {hit.name} avoids {hit.allergens.join(', ')} — this recipe
-                  contains them.
-                </li>
-              ))}
-            </ul>
-          </div>
         )}
 
         {mode !== 'reader' && !isTip && healthierPreview && (

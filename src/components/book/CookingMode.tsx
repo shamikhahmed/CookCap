@@ -5,6 +5,7 @@ import { createPortal } from 'react-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { Icon } from '@/components/ui/Icon';
 import { useBook } from '@/components/book/BookController';
+import { AllergyWarning } from '@/components/book/AllergyWarning';
 import { useApp } from '@/components/app/AppStore';
 import { LogMealDialog } from '@/components/profiles/LogMealDialog';
 import { motionReduce, useDialogA11y } from '@/lib/a11y/dialog';
@@ -297,6 +298,7 @@ export function CookingMode({
 
           {phase === 'mise' && (
             <div className="flex min-h-0 flex-1 flex-col px-4 py-4 sm:px-8">
+              <AllergyWarning recipe={recipe} className="mb-4" />
               <p className="mb-3 text-center text-sm text-[color:var(--color-ink-soft)]">
                 Gather what you need — then start. Skip anytime.
               </p>

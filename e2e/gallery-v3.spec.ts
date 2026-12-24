@@ -57,8 +57,8 @@ function url(path: string) {
 
 async function dismissChrome(page: Page) {
   for (let i = 0; i < 3; i++) {
-    await page.getByRole('button', { name: 'Got it' }).click({ timeout: 2500 }).catch(() => undefined);
-    await page.getByRole('button', { name: 'Dismiss' }).click({ timeout: 2500 }).catch(() => undefined);
+    await page.getByRole('button', { name: 'Got it' }).click({ timeout: 500 }).catch(() => undefined);
+    await page.getByRole('button', { name: 'Dismiss' }).click({ timeout: 500 }).catch(() => undefined);
     await page.keyboard.press('Escape').catch(() => undefined);
   }
 }

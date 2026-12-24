@@ -1,3 +1,9 @@
+## [3.8.1] — 2026-12-24 · One object per app
+
+- The allergy warning is now the first thing on a recipe and on the "gather" screen in cooking mode. It used to sit below the story, easy to miss.
+- Everyone you tick under "Cooking for" is checked in every mode, not only in Mother mode.
+- New gallery pictures of the inner screens.
+
 ## [3.8.0] — 2026-12-24 · One object per app
 
 - New splash and welcome screens built around a copper pot, modelled and rendered for this app in Blender.
