@@ -19,7 +19,7 @@ Nutrition values are estimates.
 
 - Hardcover flip book + cook mode + search + shopping + meal planner
 - Cover opens on a leather hinge (animation bible); dresser first-run feels like wood
-- **790 recipes** (`getCatalogRecipeCount()` / `RECIPES.length`) — family editorial + local world table (no live MealDB)
+- **806 recipes** (`getCatalogRecipeCount()` / `RECIPES.length`) — family editorial + local world table (no live MealDB)
 - Wooden reading table + paper tabs stuck to wood (phone wood frame)
 - Footer: Home · ±5 jump · scrub slider · go-to page #
 - Smart search phrases · occasions · print · guest PIN · merge backup
