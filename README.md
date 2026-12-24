@@ -5,7 +5,7 @@
 
 ![A copper cooking pot and wooden spoon](public/assets/pitch/object.webp)
 
-**Version:** 3.8.1 · [Open CookCap](https://shamikhahmed.github.io/CookCap/) · [Presentation](https://shamikhahmed.github.io/CookCap/pitch.html) · [Example days](https://shamikhahmed.github.io/apps/cookcap/)
+**Version:** 3.8.2 · [Open CookCap](https://shamikhahmed.github.io/CookCap/) · [Presentation](https://shamikhahmed.github.io/CookCap/pitch.html) · [Example days](https://shamikhahmed.github.io/apps/cookcap/)
 
 <p><img src="public/assets/pitch/1.webp" alt="It opens like a book." width="200"> <img src="public/assets/pitch/2.webp" alt="It opens like a book." width="200"> <img src="public/assets/pitch/3.webp" alt="Hands in the dough? One big step." width="200"> <img src="public/assets/pitch/4.webp" alt="Hands in the dough? One big step." width="200"></p>
 
@@ -44,7 +44,7 @@ Capture (reviewer, outside sandbox): `bash qa/marketing/capture.sh`
 
 ## Stack
 
-Next.js 15 (`output: 'export'`) · React 19 · Tailwind v4 · Motion · IndexedDB · SW `cookcap-v379`
+Next.js 15 (`output: 'export'`) · React 19 · Tailwind v4 · Motion · IndexedDB · SW `cookcap-v380`
 
 ## Run
 

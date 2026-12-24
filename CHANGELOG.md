@@ -1,3 +1,8 @@
+## [3.8.2] — 2026-12-24
+
+- CookCap now opens without internet after a single visit. Before, some parts were saved only on the second visit, and losing the connection early showed an error page.
+- The recipe count in the documents is right: 806.
+
 ## [3.8.1] — 2026-12-24 · One object per app
 
 - The allergy warning is now the first thing on a recipe and on the "gather" screen in cooking mode. It used to sit below the story, easy to miss.

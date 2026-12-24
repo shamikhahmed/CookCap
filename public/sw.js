@@ -17,7 +17,7 @@
   Works under GitHub Pages project path (/CookCap/) by deriving BASE from the
   script URL. Local/static export root uses BASE ''.
 */
-const VERSION = 'cookcap-v379';
+const VERSION = 'cookcap-v380';
 const SHELL = `${VERSION}-shell`;
 const ASSETS = `${VERSION}-assets`;
 const BASE = new URL('./', self.location.href).pathname.replace(/\/$/, '');
@@ -32,6 +32,9 @@ const SHELL_URLS = [
   root('/icons/icon-512.png'),
   root('/icons/maskable-512.png'),
 ];
+
+// Filled by scripts/precache.mjs after the build: every program file, so one visit is enough for offline.
+const PRECACHE = [];
 
 function assetUrlsFromHtml(html, baseHref) {
   const urls = new Set();
@@ -98,9 +101,26 @@ async function precacheShell() {
   );
 }
 
+async function precacheProgram() {
+  const cache = await caches.open(ASSETS);
+  const queue = PRECACHE.map(root);
+  const next = async () => {
+    for (let u = queue.shift(); u; u = queue.shift()) {
+      try {
+        // the same path can hold a new picture after an update, so only hashed files are taken from the browser's own cache
+        if (await cache.match(u)) continue;
+        await putOk(cache, u, await fetch(u, { cache: u.includes('/_next/static/') ? 'default' : 'no-cache', credentials: 'same-origin' }));
+      } catch {
+        /* the connection dropped: the fetch handler saves it later */
+      }
+    }
+  };
+  await Promise.all([next(), next(), next(), next()]);
+}
+
 self.addEventListener('install', (event) => {
   // Precache only — do not skipWaiting (avoids mid-session takeover on iPhone).
-  event.waitUntil(precacheShell());
+  event.waitUntil(precacheShell().then(precacheProgram));
 });
 
 self.addEventListener('activate', (event) => {
