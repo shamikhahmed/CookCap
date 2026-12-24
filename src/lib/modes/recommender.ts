@@ -1,7 +1,16 @@
 import type { ModeDef } from '@/lib/modes/types';
+import { allergenHits, hasMeatOrFish } from '@/lib/recipes/allergens';
 import { getMode } from '@/lib/modes/registry';
 import type { ModeId, Profile } from '@/lib/profiles/types';
 import type { Recipe } from '@/lib/recipes/types';
+
+/** Reading 800 ingredient lists on every ranking is wasteful; remember the answer per recipe. */
+const MEAT_CACHE = new WeakMap<Recipe, boolean>();
+function meatOrFish(r: Recipe): boolean {
+  let v = MEAT_CACHE.get(r);
+  if (v === undefined) MEAT_CACHE.set(r, (v = hasMeatOrFish(r)));
+  return v;
+}
 
 export interface ScoreResult {
   score: number;
@@ -181,22 +190,17 @@ export function scoreRecipe(
   }
 
   for (const eater of eaters) {
-    if (eater.avoid.length && recipe.allergens?.length) {
-      const hits = recipe.allergens.filter((a) =>
-        eater.avoid.some((av) => a.toLowerCase() === av.toLowerCase()),
-      );
-      if (hits.length) {
-        score -= hits.length * 5;
-        penalties.push(`contains ${hits.join(', ')}`);
-      }
+    const hits = allergenHits(eater.avoid, recipe.allergens);
+    if (hits.length) {
+      score -= hits.length * 5;
+      penalties.push(`contains ${hits.join(', ')}`);
     }
 
-    if (eater.vegan && !tags.has('vegan') && recipe.allergens?.some((a) =>
-      ['dairy', 'egg', 'meat', 'fish', 'shellfish'].includes(a.toLowerCase()),
-    )) {
-      score -= 2;
-    } else if (eater.vegetarian && recipe.allergens?.some((a) =>
-      ['meat', 'fish', 'shellfish'].includes(a.toLowerCase()),
+    if ((eater.vegetarian || eater.vegan) && meatOrFish(recipe)) {
+      score -= 5;
+      penalties.push('contains meat or fish');
+    } else if (eater.vegan && !tags.has('vegan') && recipe.allergens?.some((a) =>
+      ['dairy', 'egg'].includes(a.toLowerCase()),
     )) {
       score -= 2;
     } else if (eater.vegetarian && tags.has('vegetarian')) {

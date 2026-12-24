@@ -5,14 +5,18 @@ import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { useApp } from '@/components/app/AppStore';
 import { Icon } from '@/components/ui/Icon';
 import { motionReduce, useDialogA11y } from '@/lib/a11y/dialog';
-import { calcTargets, NUTRITION_DISCLAIMER } from '@/lib/profiles/nutrition';
+import {
+  calcTargets,
+  CUT_NOT_SAFE_NOTE,
+  cutIsSafe,
+  NUTRITION_DISCLAIMER,
+} from '@/lib/profiles/nutrition';
+import { ALLERGEN_NOTICE, ALLERGENS, normalizeAllergen } from '@/lib/recipes/allergens';
 import {
   makeProfile,
   type Goal,
   type Profile,
 } from '@/lib/profiles/types';
-
-const ALLERGENS = ['dairy', 'gluten', 'nuts', 'eggs', 'shellfish'] as const;
 
 const GOAL_OPTIONS: { id: Goal; label: string }[] = [
   { id: 'maintain', label: 'Maintain' },
@@ -181,8 +185,8 @@ export function ProfilesDrawer({ open, onClose }: { open: boolean; onClose: () =
     if (!editing) return;
     setEditing({
       ...editing,
-      avoid: editing.avoid.includes(a)
-        ? editing.avoid.filter((x) => x !== a)
+      avoid: editing.avoid.some((x) => normalizeAllergen(x) === a)
+        ? editing.avoid.filter((x) => normalizeAllergen(x) !== a)
         : [...editing.avoid, a],
     });
   };
@@ -334,7 +338,7 @@ export function ProfilesDrawer({ open, onClose }: { open: boolean; onClose: () =
                     </p>
                     <div className="flex flex-wrap gap-1.5">
                       {ALLERGENS.map((a) => {
-                        const on = editing.avoid.includes(a);
+                        const on = editing.avoid.some((x) => normalizeAllergen(x) === a);
                         return (
                           <button
                             key={a}
@@ -352,6 +356,9 @@ export function ProfilesDrawer({ open, onClose }: { open: boolean; onClose: () =
                         );
                       })}
                     </div>
+                    <p className="mt-1.5 text-xs text-[color:var(--color-ink-faint)]">
+                      {ALLERGEN_NOTICE}
+                    </p>
                   </div>
 
                   <label className="block text-xs uppercase tracking-wide text-[color:var(--color-ink-faint)]">
@@ -407,6 +414,18 @@ export function ProfilesDrawer({ open, onClose }: { open: boolean; onClose: () =
                       {liveTargets.carbs} g carbs · {liveTargets.fat} g fat
                     </p>
                   ) : null}
+
+                  {editing.goal === 'cut' &&
+                    !editing.targetsManual &&
+                    !cutIsSafe({
+                      age: Number(editing.age) || undefined,
+                      heightCm: Number(editing.heightCm) || undefined,
+                      weightKg: Number(editing.weightKg) || undefined,
+                    }) && (
+                      <p className="text-sm text-[color:var(--color-ink)]" role="status">
+                        {CUT_NOT_SAFE_NOTE}
+                      </p>
+                    )}
 
                   {saveError && (
                     <p className="rounded-lg bg-[color:var(--color-danger)]/10 p-3 text-sm text-[color:var(--color-danger)]" role="alert">

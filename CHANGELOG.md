@@ -1,3 +1,18 @@
+## [3.8.0] — 2026-12-24 · One object per app
+
+- New splash and welcome screens built around a copper pot, modelled and rendered for this app in Blender.
+- A cookbook with no cover photo now has the copper pot on its cover.
+- Checked at phone, short phone, tablet and computer sizes, in light and dark.
+- Allergy safety: allergens are now also read from each recipe's ingredient list. Shellfish, peanut, sesame, nuts, fish and more were missing on many recipes.
+- You can now avoid peanut, fish, soy and sesame too. "Eggs" in saved profiles works again, and the warning shows in every mode.
+- Hidden: Montreal Smoked Meat. It uses curing salt but gave no safe amount.
+- Safer kitchen steps: marinate chicken in the fridge, do not rinse raw chicken, and shorter fridge times for two dishes.
+- "Log this" now counts one serving as one serving. It used to divide by the whole recipe.
+- "Make it healthier" shows only on recipes with real swaps, and uses their numbers.
+- Calories that did not fit the recipe's own protein, carbs and fat are worked out again and marked as an estimate.
+- Vegetarian recipes no longer list chicken stock or lard. Vietnamese parcels with chicken moved to World.
+- The app no longer suggests a calorie cut for under-18s or for people who are underweight.
+
 ## Motion craft — 2026-11-26
 
 - Motion contract: this app does **not** vendor Cap design-system CSS; fleet source of truth is `Cap-Apps/capricorn-tooling/shared/design-system/MOTION.md` (`--cap-dur-*`, app-shell instant reveals via `data-cap-app="1"`).

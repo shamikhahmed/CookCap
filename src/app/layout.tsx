@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { Caveat, Fraunces, Inter, Source_Serif_4 } from 'next/font/google';
 import './globals.css';
+import './cap-poster.css';
 import { AppStore } from '@/components/app/AppStore';
 import { ServiceWorker } from '@/components/app/ServiceWorker';
 import { ChunkRecovery } from '@/components/app/ChunkRecovery';

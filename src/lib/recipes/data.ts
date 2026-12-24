@@ -5,6 +5,7 @@ import { FOODFUSION_RECIPES } from './data-foodfusion';
 import { GOAL_RECIPES } from './data-goal';
 import { SERVE_WITH_RECIPES } from './data-serve-with';
 import { WORLD_TABLE_RECIPES } from './data-world-table';
+import { HIDDEN_RECIPE_IDS, withSafetyData } from './safety';
 
 /**
  * The cookbook's recipes. Flagship entries below are fully editorial; the
@@ -15,7 +16,7 @@ import { WORLD_TABLE_RECIPES } from './data-world-table';
  * `data-world-table.ts` = restored world-table catalog (bundled heroes; no third-party UI credit).
  * Heroes fall back to procedural art (`hero.ts`) until photos are added.
  */
-export const RECIPES: Recipe[] = [
+const ALL_RECIPES: Recipe[] = [
   {
     id: 'buttermilk-pancakes',
     chapter: 'baking',
@@ -304,7 +305,7 @@ export const RECIPES: Recipe[] = [
     warnings: ['Amchur is sour — add gradually and taste.'],
     substitutions: [{ from: 'amchur', to: 'a squeeze of lemon at the end' }],
     equipment: ['Heavy pot'],
-    storage: 'Improves overnight; keeps 5 days refrigerated.',
+    storage: 'Improves overnight; keeps 3 to 4 days refrigerated.',
     reheating: 'Loosen with a splash of water over low heat.',
     related: ['shakshuka', 'masala-chai'],
     heroSeed: 14,
@@ -628,6 +629,13 @@ export const RECIPES: Recipe[] = [
   ...SERVE_WITH_RECIPES,
   ...WORLD_TABLE_RECIPES,
 ];
+
+/** Every id ever shipped, hidden ones too, so saved favourites and notes are not cleaned away. */
+export const KNOWN_RECIPE_IDS: string[] = ALL_RECIPES.map((r) => r.id);
+
+export const RECIPES: Recipe[] = ALL_RECIPES.filter((r) => !HIDDEN_RECIPE_IDS.has(r.id)).map(
+  withSafetyData,
+);
 
 export const RECIPE_MAP = Object.fromEntries(RECIPES.map((r) => [r.id, r])) as Record<
   string,

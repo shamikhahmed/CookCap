@@ -2,7 +2,7 @@
 
 Cap-family offline-first cookbook PWA. Name your book → **`{Name} Cooks`**.
 
-**Live:** https://shamikhahmed.github.io/CookCap/ · **v3.7.8** (HIG 3 chrome + offline shell + AA cover)
+**Live:** https://shamikhahmed.github.io/CookCap/ · **v3.8.0** (HIG 3 chrome + offline shell + AA cover)
 
 ## Features
 
@@ -33,7 +33,7 @@ Capture (reviewer, outside sandbox): `bash qa/marketing/capture.sh`
 
 ## Stack
 
-Next.js 15 (`output: 'export'`) · React 19 · Tailwind v4 · Motion · IndexedDB · SW `cookcap-v378`
+Next.js 15 (`output: 'export'`) · React 19 · Tailwind v4 · Motion · IndexedDB · SW `cookcap-v379`
 
 ## Run
 

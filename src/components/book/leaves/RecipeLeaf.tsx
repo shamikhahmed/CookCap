@@ -15,7 +15,8 @@ import { FitBadge } from '@/components/profiles/FitBadge';
 import { LogMealDialog } from '@/components/profiles/LogMealDialog';
 import { Icon } from '@/components/ui/Icon';
 import { formatCost, estCostPkr } from '@/lib/cost/ingredient-cost';
-import { applyHealthier } from '@/lib/profiles/nutrition';
+import { applyHealthier, hasHealthierSwaps } from '@/lib/profiles/nutrition';
+import { ALLERGEN_NOTICE, allergenHits } from '@/lib/recipes/allergens';
 import { getImage } from '@/lib/recipes/images';
 import { storyByline } from '@/lib/edition';
 import { RECIPES } from '@/lib/recipes/data';
@@ -179,8 +180,8 @@ function RecipeContent({ recipe, prefetch = false }: { recipe: Recipe; prefetch?
   };
 
   const healthierMacros =
-    healthierOn && mode !== 'reader'
-      ? applyHealthier(recipe.nutrition)
+    healthierOn && mode !== 'reader' && hasHealthierSwaps(recipe)
+      ? applyHealthier(recipe.nutrition, recipe.healthierSwaps)
       : null;
   const displayNutrition = healthierMacros
     ? {
@@ -192,23 +193,21 @@ function RecipeContent({ recipe, prefetch = false }: { recipe: Recipe; prefetch?
       }
     : recipe.nutrition;
   const healthierPreview =
-    mode !== 'reader' ? applyHealthier(recipe.nutrition) : null;
+    mode !== 'reader' && hasHealthierSwaps(recipe)
+      ? applyHealthier(recipe.nutrition, recipe.healthierSwaps)
+      : null;
 
-  /** Mother mode: cooking-for list, else active profile (so allergens still warn). */
-  const motherTargetIds =
-    mode === 'mother'
-      ? cookingForIds.length > 0
-        ? cookingForIds
-        : activeProfile
-          ? [activeProfile.id]
-          : []
-      : [];
-  const motherAllergenHits = motherTargetIds.flatMap((id) => {
+  /** Everyone being cooked for, else the active profile. Warns in every mode. */
+  const allergenTargetIds =
+    mode === 'mother' && cookingForIds.length > 0
+      ? [...new Set([...cookingForIds, ...(activeProfile ? [activeProfile.id] : [])])]
+      : activeProfile
+        ? [activeProfile.id]
+        : [];
+  const personAllergenHits = allergenTargetIds.flatMap((id) => {
     const p = profiles.find((x) => x.id === id);
-    if (!p?.avoid?.length || !recipe.allergens?.length) return [];
-    const hits = recipe.allergens.filter((a) =>
-      p.avoid.some((av) => av.toLowerCase() === a.toLowerCase()),
-    );
+    if (!p) return [];
+    const hits = allergenHits(p.avoid, recipe.allergens);
     return hits.length ? [{ name: p.name, allergens: hits }] : [];
   });
 
@@ -450,9 +449,11 @@ function RecipeContent({ recipe, prefetch = false }: { recipe: Recipe; prefetch?
                 </div>
               ))}
             </div>
-            {!recipe.macrosVerified && (
+            {(recipe.caloriesFromMacros || !recipe.macrosVerified) && (
               <p className="mt-1.5 text-xs text-[color:var(--color-ink-faint)]">
-                Estimated macros
+                {recipe.caloriesFromMacros
+                  ? 'Estimate: calories worked out from the protein, carbs and fat'
+                  : 'Estimated macros'}
               </p>
             )}
           </>
@@ -537,7 +538,11 @@ function RecipeContent({ recipe, prefetch = false }: { recipe: Recipe; prefetch?
           </div>
         )}
 
-        {motherAllergenHits.length > 0 && (
+        {!isTip && (
+          <p className="mt-2 text-sm text-[color:var(--color-ink-soft)]">{ALLERGEN_NOTICE}</p>
+        )}
+
+        {personAllergenHits.length > 0 && (
           <div
             className="mt-3 rounded-md border-l-4 p-3 text-base text-[color:var(--color-ink-soft)]"
             style={{
@@ -551,7 +556,7 @@ function RecipeContent({ recipe, prefetch = false }: { recipe: Recipe; prefetch?
               Allergen watch
             </div>
             <ul className="space-y-0.5">
-              {motherAllergenHits.map((hit) => (
+              {personAllergenHits.map((hit) => (
                 <li key={hit.name}>
                   {hit.name} avoids {hit.allergens.join(', ')} — this recipe
                   contains them.
@@ -814,7 +819,7 @@ function RecipeContent({ recipe, prefetch = false }: { recipe: Recipe; prefetch?
           <Section title="Nutrition" accent={chapter.tab}>
             <p className="mb-2 text-xs text-[color:var(--color-ink-faint)]">
               Nutrition values are estimates.
-              {healthierOn && mode !== 'reader' ? ' Healthier swaps applied.' : ''}
+              {healthierMacros ? ' Healthier swaps applied.' : ''}
             </p>
             <div className="grid grid-cols-3 gap-2 sm:grid-cols-6">
               {(

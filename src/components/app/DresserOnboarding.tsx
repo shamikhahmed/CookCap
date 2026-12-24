@@ -14,7 +14,6 @@ import { PRODUCT_NAME } from '@/lib/edition';
 import { PRODUCT_TAGLINE } from '@/lib/version';
 import { useDialogA11y } from '@/lib/a11y/dialog';
 import { playBookStamp, playDrawerClose, playDrawerOpen } from '@/lib/sound/dresser';
-import { EASE_OUT_SOFT } from '@/lib/motion';
 import { QUICK_MODES, useOnboardingSteps, type OnboardStep } from './onboarding/useOnboardingSteps';
 
 type DrawerId = 'name' | 'profile' | 'mode' | 'reveal';
@@ -252,6 +251,25 @@ export function DresserOnboarding({
           exit={{ opacity: 0 }}
           transition={{ duration: reduce ? 0.15 : 0.4 }}
         >
+          {step === 'welcome' && (
+            <div className="cap-poster cap-poster--fixed">
+              {/* eslint-disable-next-line @next/next/no-img-element -- static export, one fixed picture */}
+              <img className="cap-poster__art" src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/assets/welcome.webp`} alt="" width={900} height={1440} />
+              <div className="cap-poster__copy">
+                <p className="cap-poster__name">{PRODUCT_NAME}</p>
+                <h1 id={titleId} className="cap-poster__line">
+                  A living family cookbook
+                </h1>
+                <p className="cap-poster__sub">{PRODUCT_TAGLINE}</p>
+                <button type="button" onClick={submitWelcome} className="cap-poster__go">
+                  Begin
+                </button>
+                <button type="button" onClick={setupLater} className="cap-poster__alt">
+                  Set up later
+                </button>
+              </div>
+            </div>
+          )}
           <div className="dresser-scrim" aria-hidden />
 
           <header className="dresser-chrome relative z-20 mx-3 mt-[max(0.5rem,env(safe-area-inset-top))] flex items-center justify-between gap-3 rounded-xl px-4 py-2">
@@ -309,34 +327,6 @@ export function DresserOnboarding({
                     />
                   ))}
                 </div>
-              )}
-
-              {/* Welcome plate on top */}
-              {step === 'welcome' && (
-                <motion.div
-                  className="dresser-plate"
-                  initial={{ opacity: 0, y: 12 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.45, ease: EASE_OUT_SOFT }}
-                >
-                  <p className="text-xs uppercase tracking-[0.35em] text-[color:var(--color-ink-faint)]">
-                    {PRODUCT_NAME} · a living family cookbook
-                  </p>
-                  <h1
-                    id={titleId}
-                    className="mt-2 font-serif text-2xl font-semibold text-[color:var(--color-ink)] sm:text-3xl"
-                  >
-                    A living family cookbook
-                  </h1>
-                  <p className="mt-2 text-sm text-[color:var(--color-ink-soft)]">{PRODUCT_TAGLINE}</p>
-                  <button
-                    type="button"
-                    onClick={submitWelcome}
-                    className="mt-5 min-h-11 w-full rounded-xl bg-[color:var(--color-accent)] px-4 py-3 font-medium text-white"
-                  >
-                    Begin
-                  </button>
-                </motion.div>
               )}
 
               {/* Dresser body — true 3D pull-out drawers */}

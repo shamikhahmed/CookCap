@@ -1,5 +1,5 @@
 {
-  "at": "2026-08-04T09:26:21.820Z",
+  "at": "2026-12-24T00:55:25.224Z",
   "base": "http://127.0.0.1:3456/CookCap",
   "failed": 0,
   "results": [
@@ -46,17 +46,17 @@
     {
       "id": "lightbook stage not cream",
       "pass": true,
-      "detail": "bg=color(srgb 0.868627 0.792157 0.664706)"
+      "detail": "bg=color(srgb 0.87451 0.801961 0.688235)"
     },
     {
       "id": "lightbook wood token",
       "pass": true,
-      "detail": "--dr-wood=color-mix(in srgb,#f3ecdb 50%,#c8a878)"
+      "detail": "--dr-wood=color-mix(in srgb,#f6f1e7 50%,#c8a878)"
     },
     {
       "id": "lightbook book-table surface",
       "pass": true,
-      "detail": "linear-gradient(color(srgb 0.879137 0.808784 0.691529) 0px, color(srgb 0.868627 "
+      "detail": "linear-gradient(color(srgb 0.884549 0.817804 0.713176) 0px, color(srgb 0.87451 0"
     },
     {
       "id": "lightbook paper tabs present",
@@ -71,7 +71,7 @@
     {
       "id": "lightbook tab label AA (≥4.5)",
       "pass": true,
-      "detail": "ratio=15.84 fg=rgb(31, 24, 20) bg=rgb(249, 243, 230)"
+      "detail": "ratio=16.38 fg=rgb(31, 24, 20) bg=rgb(251, 247, 238)"
     },
     {
       "id": "candlelit stage wood backgroundImage",
@@ -106,7 +106,7 @@
     {
       "id": "candlelit tab label AA (≥4.5)",
       "pass": true,
-      "detail": "ratio=11.96 fg=rgb(247, 240, 230) bg=rgb(56, 44, 34)"
+      "detail": "ratio=13.84 fg=rgb(239, 230, 214) bg=rgb(31, 27, 20)"
     },
     {
       "id": "modern stage wood backgroundImage",
@@ -116,17 +116,17 @@
     {
       "id": "modern stage not cream",
       "pass": true,
-      "detail": "bg=color(srgb 0.916667 0.892157 0.851961)"
+      "detail": "bg=color(srgb 0.904902 0.87451 0.819608)"
     },
     {
       "id": "modern wood token",
       "pass": true,
-      "detail": "--dr-wood=color-mix(in srgb,#faf7f2 75%,#b9a98f)"
+      "detail": "--dr-wood=color-mix(in srgb,#f6f1e7 75%,#b9a98f)"
     },
     {
       "id": "modern book-table surface",
       "pass": true,
-      "detail": "linear-gradient(color(srgb 0.923333 0.900784 0.863804) 0px, color(srgb 0.916667 "
+      "detail": "linear-gradient(color(srgb 0.91251 0.884549 0.834039) 0px, color(srgb 0.904902 0"
     },
     {
       "id": "modern paper tabs present",
@@ -141,12 +141,12 @@
     {
       "id": "modern tab label AA (≥4.5)",
       "pass": true,
-      "detail": "ratio=18.81 fg=rgb(20, 17, 14) bg=rgb(255, 255, 255)"
+      "detail": "ratio=16.38 fg=rgb(31, 24, 20) bg=rgb(251, 247, 238)"
     },
     {
       "id": "phone stage wood backgroundImage",
       "pass": true,
-      "detail": "radial-gradient(100% 80% at 50% 0px, rgba(255, 255, 255, 0.1), rgba(0, 0, 0, 0) "
+      "detail": "radial-gradient(100% 80% at 50% 0px, color(srgb 1 1 1 / 0.1), rgba(0, 0, 0, 0) 5"
     },
     {
       "id": "phone stage not cream",
@@ -173,17 +173,17 @@
     {
       "id": "lightbook tab label AA (≥4.5)",
       "pass": true,
-      "detail": "ratio=15.84 fg=rgb(31, 24, 20) bg=rgb(249, 243, 230)"
+      "detail": "ratio=16.38 fg=rgb(31, 24, 20) bg=rgb(251, 247, 238)"
     },
     {
       "id": "candlelit tab label AA (≥4.5)",
       "pass": true,
-      "detail": "ratio=11.96 fg=rgb(247, 240, 230) bg=rgb(56, 44, 34)"
+      "detail": "ratio=13.84 fg=rgb(239, 230, 214) bg=rgb(31, 27, 20)"
     },
     {
       "id": "modern tab label AA (≥4.5)",
       "pass": true,
-      "detail": "ratio=18.81 fg=rgb(20, 17, 14) bg=rgb(255, 255, 255)"
+      "detail": "ratio=16.38 fg=rgb(31, 24, 20) bg=rgb(251, 247, 238)"
     }
   ]
 }

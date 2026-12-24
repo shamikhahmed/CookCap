@@ -28,7 +28,7 @@ export function CoverLeaf() {
   return (
     <div
       data-tap-advance
-      className="leather relative flex h-full w-full cursor-pointer flex-col items-center justify-center overflow-hidden text-center"
+      className={`leather relative flex h-full w-full cursor-pointer flex-col items-center justify-center overflow-hidden text-center ${coverUrl ? '' : 'cover-default'}`}
     >
       <button
         type="button"
@@ -37,6 +37,9 @@ export function CoverLeaf() {
         onClick={() => next()}
       />
 
+      {!coverUrl && (
+        <img className="cover-art" src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/assets/welcome.webp`} alt="" />
+      )}
       {coverUrl && (
         <img
           src={coverUrl}
@@ -45,10 +48,10 @@ export function CoverLeaf() {
           className="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover"
         />
       )}
-      <div className="pointer-events-none absolute inset-y-0 left-0 z-[1] w-6 bg-gradient-to-r from-black/40 to-transparent" />
+      {coverUrl && <div className="pointer-events-none absolute inset-y-0 left-0 z-[1] w-6 bg-gradient-to-r from-black/40 to-transparent" />}
       <div
         className={`pointer-events-none absolute inset-0 z-[1] rounded-[inherit] ${
-          coverUrl ? 'bg-black/45 shadow-[inset_0_0_60px_rgba(0,0,0,0.55)]' : 'shadow-[inset_0_0_60px_rgba(0,0,0,0.5)]'
+          coverUrl ? 'bg-black/45 shadow-[inset_0_0_60px_rgba(0,0,0,0.55)]' : ''
         }`}
       />
 

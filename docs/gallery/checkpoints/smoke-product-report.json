@@ -1,12 +1,12 @@
 {
-  "at": "2026-08-04T09:33:33.086Z",
+  "at": "2026-12-24T00:55:30.586Z",
   "base": "http://127.0.0.1:3456/CookCap",
   "failed": 0,
   "results": [
     {
       "id": "S1 footer page chrome",
       "pass": true,
-      "detail": "Scrub pages 1 / 826"
+      "detail": "Scrub pages 1 / 825"
     },
     {
       "id": "S2 book-frame",

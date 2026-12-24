@@ -315,7 +315,7 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
         [1, 'tablespoon', 'Vegetable Oil'],
         [5, 'Large', 'Eggs'],
         [1, 'tsp', 'Sesame Seed Oil'],
-        [2, 'tsp', 'Chicken Bouillon Powder'],
+        [2, 'tsp', 'Vegetable Bouillon Powder'],
         [2, 'tsp', 'Sugar'],
         [0.5, 'tsp', 'Pepper'],
         [0.25, 'tsp', 'Salt'],
@@ -323,13 +323,13 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
         [2, 'cups', 'Jasmine Rice']
     ],
     steps: [
-      'You can use chicken broth in place of the chicken bouillon powder. Add 1/4 cup of broth followed by 2 teaspoons of cornstarch dissolved in 1 tablespoPrepare the tomatoes:',
+      'You can use vegetable broth in place of the vegetable bouillon powder. Add 1/4 cup of broth followed by 2 teaspoons of cornstarch dissolved in 1 tablespoPrepare the tomatoes:',
       'Slice the tomatoes in half. Remove the tough stem from each half that connects to the vine. Cut each half into equal thirds (you’ll get 6 slices from each tomato).',
       'Make the soft scrambled eggs:',
       'In a cold, 8 to 10-inch nonstick skillet, add the vegetable oil and beaten eggs. Turn the heat to medium. Once a thin layer of eggs is just beginning to cook on the bottom, push the eggs in one direction to create layers of scrambled eggs.',
       'Cook, gently stirring the whole time, until the scramble eggs are mostly set but still slightly wet and shiny, 2 to 5 minutes. Remove the eggs to a plate and, if needed, wipe out the pan.',
       'Stir-fry the tomatoes and seasonings:',
-      'Add the sesame oil to the pan followed by the tomatoes and stir-fry over medium heat until the tomatoes are softened but not mushy, about 3 minutes. Add the chicken bouillon powder, sugar, and white pepper. Toss until combined and the sugar and bouillon have dissolved, about 1 minute.',
+      'Add the sesame oil to the pan followed by the tomatoes and stir-fry over medium heat until the tomatoes are softened but not mushy, about 3 minutes. Add the vegetable bouillon powder, sugar, and white pepper. Toss until combined and the sugar and bouillon have dissolved, about 1 minute.',
       'Add eggs, stir-fry, and garnish:',
       'Add the eggs back to the pan with the tomatoes. Stir-fry for about 2 minutes to heat through and combine. Taste, adding salt only if needed. Sprinkle with the green onions and serve with steamed rice.on of water, plus salt to taste.'
     ],
@@ -357,7 +357,7 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
     spice: 1,
     allergens: [],
     ing: [
-        [3, 'cups', 'Chicken Stock'],
+        [3, 'cups', 'Vegetable Stock'],
         [0.25, 'tsp', 'Salt'],
         [0.25, 'tsp', 'Sugar'],
         [null, 'pinch', 'Pepper'],
@@ -369,9 +369,9 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
         [0.25, 'cup', 'Spring Onions']
     ],
     steps: [
-      'In a wok add chicken broth and wait for it to boil.',
+      'In a wok add vegetable broth and wait for it to boil.',
       'Next add salt, sugar, white pepper, sesame seed oil.',
-      'When the chicken broth is boiling add the vegetables to the wok.',
+      'When the vegetable broth is boiling add the vegetables to the wok.',
       'To thicken the sauce, whisk together 1 Tablespoon of cornstarch and 2 Tablespoon of water in a bowl and slowly add to your soup until it\'s the right thickness.',
       'Next add 1 egg slightly beaten with a knife or fork and add it to the soup slowly and stir for 8 seconds',
       'Serve the soup in a bowl and add the green onions on top.'
@@ -766,7 +766,7 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
     ing: [
         [1.5, 'pounds sliced', 'Egg Plants'],
         [2, 'tablespoons', 'Peanut Oil'],
-        [0.25, 'cup', 'Chicken Stock'],
+        [0.25, 'cup', 'Vegetable Stock'],
         [2, 'tsp', 'Sugar'],
         [0.5, 'tsp', 'Soy Sauce'],
         [1, '½ tbsp', 'Chilli Bean Paste'],
@@ -784,7 +784,7 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
       '**Sichuan peppercorns are available at some stores and online for quite cheap. They aren\'t spicy like other peppers but rather have a citrusy flavor and induce a tingly, numbing sensation like a carbonated drink.',
       'Prep eggplant, chili sauce, cornstarch slurry, vinegar and scallions:',
       'Begin your mise en place. Quarter the eggplant lengthwise and chop into large batons and set aside.',
-      'In a small bowl, mix together the chicken stock, sugar, and soy sauce and set it aside.',
+      'In a small bowl, mix together the vegetable stock, sugar, and soy sauce and set it aside.',
       'In a second bowl, mix together the chili bean paste, garlic, ginger, and sichuan peppercorns and set it aside.',
       'In a third bowl, mix together the cornstarch with a tablespoon of water and set it aside.',
       'Lastly, in a fourth bowl, mix together the scallions and vinegar and set it aside.',
@@ -792,7 +792,7 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
       'Place the oil in a wok or large sauté pan over medium-high heat until the oil is almost smoking. Add the eggplant and sauté, allowing it to sit for a few seconds each time you move it to allow it to brown and blister. If the eggplant absorbs all the oil and some pieces don\'t get any then add a little more oil.',
       'Add the chili bean paste, garlic, ginger, and sichuan peppercorns and sauté:',
       'until fragrant, about 30 seconds.',
-      'Add the chicken stock mixture:',
+      'Add the vegetable stock mixture:',
       'turn the heat to medium-low and simmer for 90 seconds.',
       'Add the cornstarch mixture:',
       'and stir together until the sauce thickens a bit.',
@@ -10457,7 +10457,7 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
         [4, 'tablespoons', 'Cornstarch']
     ],
     steps: [
-      'Wash chicken with lemon',
+      'Rub chicken with lemon (do not rinse raw chicken; it spreads germs)',
       'Drain and season chicken',
       'Using shears, cut through the meat at the tip of the drumettes',
       'Add all seasoning ingredients to the drumettes',
@@ -11179,7 +11179,7 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
     ing: [
         [4, '', 'Corn On The Cob'],
         [6, 'cups', 'Water'],
-        [2, '', 'Chicken Stock Cube'],
+        [2, '', 'Vegetable Stock Cube'],
         [2, 'cloves chopped', 'Garlic'],
         [0.5, 'tsp', 'Salt'],
         [0.5, 'tsp', 'Pepper'],
@@ -11189,7 +11189,7 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
         [1, 'cup', 'Heavy Cream']
     ],
     steps: [
-      'Place the corn, water, chicken or vegetable bouillon, garlic, salt, pepper, cilantro, potatoes and scallions in a large pot and bring to a boil. Reduce heat to medium low and simmer for approximately 4 minutes or until the corn is tender.',
+      'Place the corn, water, vegetable bouillon, garlic, salt, pepper, cilantro, potatoes and scallions in a large pot and bring to a boil. Reduce heat to medium low and simmer for approximately 4 minutes or until the corn is tender.',
       'Remove from the heat. Puruée the soup in a blender and return to the pot, add the cream and heat over medium heat for 15 minutes, stirring occasionally.',
       'Pour into bowls, garnish with cilantro and potato sticks.',
       'Notes',
@@ -11631,13 +11631,13 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
         [3, 'Cups', 'All purpose flour'],
         [1, 'tsp', 'Baking Powder'],
         [0.5, 'tsp', 'Salt'],
-        [2, 'tablespoons', 'Lard'],
+        [2, 'tablespoons', 'Vegetable Shortening'],
         [1, 'cup', 'Milk'],
         [1, 'beaten', 'Egg'],
         [1, 'cup', 'Swiss Cheese']
     ],
     steps: [
-      'Sift the flour, baking powder, and salt into a large mixing bowl. Combine the lard and milk in a saucepan, and heat until the milk is hot. Pour the hot milk into the flour mixture, and stir until a dough forms. Turn out onto a floured surface, and knead until smooth and elastic. Cover, and allow to rest for 15 minutes.',
+      'Sift the flour, baking powder, and salt into a large mixing bowl. Combine the vegetable shortening and milk in a saucepan, and heat until the milk is hot. Pour the hot milk into the flour mixture, and stir until a dough forms. Turn out onto a floured surface, and knead until smooth and elastic. Cover, and allow to rest for 15 minutes.',
       'Preheat oven to 375 degrees F (190 degrees C).',
       'Roll the dough out on a floured surface 1/4-inch thick. Cut into 4-inch rounds. Brush the outer edges of each circle with beaten egg, and fill with a small mound of cheese. Fold each circle in half to form a half-moon; press the edges with your fingers or a fork to seal. Place the empanadas onto a parchment paper-lined baking sheet. Brush the tops with remaining egg.',
       'Bake in preheated oven until golden-brown, about 20 minutes.',
@@ -11725,7 +11725,7 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
         [1.5, 'cup', 'Cassava']
     ],
     steps: [
-      'Wash chicken and pat dry',
+      'Pat chicken dry with paper towel (do not rinse it)',
       'Place in a large bowl',
       'Season with garlic, salt, pepper and turmeric (you can expand your seasoning options if you\'d like.',
       'Marinate for at least an hour',
@@ -12105,12 +12105,12 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
         [225, 'g', 'Plain Flour'],
         [null, '½ tsp', 'Salt'],
         [60, 'g', 'Butter'],
-        [60, 'g', 'Lard'],
+        [60, 'g', 'Vegetable Shortening'],
         [50, 'g', 'Cheddar Cheese'],
         [2, 'tbs', 'Water']
     ],
     steps: [
-      'For the pastry, sift the flour and salt into the bowl of a food processor, add the butter and lard, then whizz together briefly until the mixture looks like fine breadcrumbs. Tip the mixture into a bowl, then stir in the cheese and enough of the water for the mixture to come together. Tip out onto a lightly floured surface and knead briefly until smooth. Roll out thinly and line a 23cm x 4cm loose-?bottomed fluted flan tin. Prick the base with a fork. Chill for 20 minutes.',
+      'For the pastry, sift the flour and salt into the bowl of a food processor, add the butter and vegetable shortening, then whizz together briefly until the mixture looks like fine breadcrumbs. Tip the mixture into a bowl, then stir in the cheese and enough of the water for the mixture to come together. Tip out onto a lightly floured surface and knead briefly until smooth. Roll out thinly and line a 23cm x 4cm loose-?bottomed fluted flan tin. Prick the base with a fork. Chill for 20 minutes.',
       'Melt the 75g butter in a saucepan over a low heat, then add the leeks and the salt. Cover and cook for ?10 minutes until soft. Uncover the pan, increase the heat and cook ?for 2 minutes, stirring occasionally, until the liquid has evaporated. Spoon onto a plate and leave to cool.',
       'Preheat the oven to 200°C/fan180°C/gas 6. Line the pastry case with baking paper and baking beans or rice and blind bake for 15-20 minutes until the edges are biscuit-coloured. Remove the paper and beans/rice and return the case to the oven for 7-10 minutes until the base is crisp and lightly golden. Remove and set aside. Reduce the oven temperature to 190°C/fan170°C/gas 5.',
       'Put the crème fraîche into a bowl with the whole egg, egg yolks and nutmeg. Lightly beat together, then season. Stir in the leeks. Spoon ?the mixture into the tart case and bake for 35-40 minutes until set ?and lightly golden. Remove from ?the oven and leave for 10 minutes. Take out of the tin and serve.'
@@ -15729,7 +15729,7 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
     ],
     steps: [
       'STEP 1',
-      'Whizz together all of the marinade ingredients in a small food processor. Rub the marinade onto the chicken and leave for 1 hour at room temperature.',
+      'Whizz together all of the marinade ingredients in a small food processor. Rub the marinade onto the chicken and leave for 1 hour in the fridge.',
       'STEP 2',
       'Heat the oven to 190C/fan 170C/gas 5. Put the chicken in a roasting tray and cook for 1 hour 20 minutes. Rest under loose foil for 20 minutes. While the chicken is resting, mix together the slaw ingredients and season. Serve the chicken with slaw, fries and condiments.'
     ],
@@ -18822,7 +18822,7 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
     spice: 3,
     allergens: ['dairy', 'egg'],
     ing: [
-        [1, '½ tbsp', 'Thai Red Curry Paste'],
+        [1, '½ tbsp', 'Vegetarian Thai Red Curry Paste'],
         [1, 'tsp', 'Vegetable Oil'],
         [1, 'L', 'Vegetable Stock'],
         [400, 'ml', 'Coconut Milk'],
@@ -18955,7 +18955,7 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
         [1, 'sliced', 'Onion'],
         [1, 'tbsp grated', 'Ginger'],
         [1, '', 'Lemongrass'],
-        [4, 'tablespoons', 'Thai Red Curry Paste'],
+        [4, 'tablespoons', 'Vegetarian Thai Red Curry Paste'],
         [400, 'ml', 'Coconut Milk'],
         [800, 'ml', 'Vegetable Stock'],
         [null, 'To taste', 'Lime juice'],
@@ -20106,11 +20106,11 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
   }),
   r({
     id: 'mdb-53241',
-    chapter: 'vegetarian',
-    title: 'Vietnamese veg parcels',
-    tagline: 'Vietnamese vegetarian.',
-    story: 'Vietnamese veg parcels (Vietnamese). Nutrition figures below are rough estimates from ingredient count — not lab-tested.',
-    tasteLike: 'Classic Vietnamese vegetarian flavours.',
+    chapter: 'world',
+    title: 'Vietnamese chicken & veg parcels',
+    tagline: 'Vietnamese chicken.',
+    story: 'Vietnamese chicken & veg parcels (Vietnamese). Nutrition figures below are rough estimates from ingredient count — not lab-tested.',
+    tasteLike: 'Classic Vietnamese chicken flavours.',
     texture: 'Layered and satisfying.',
     cuisine: 'Vietnamese',
     difficulty: 'medium',
@@ -20121,7 +20121,7 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
     protein: 29,
     carbs: 49,
     fat: 23,
-    tags: ['vegetarian', 'vietnamese'],
+    tags: ['chicken', 'vietnamese'],
     spice: 1,
     allergens: ['gluten', 'fish'],
     ing: [
@@ -22528,7 +22528,7 @@ export const WORLD_TABLE_RECIPES: Recipe[] = [
       'Immediately add the lentils, water, broth, and salt. Bring the soup to a (gentle) boil.',
       'After it has come to a boil, reduce heat to medium-low, cover the pot halfway, and cook for 15-20 minutes or until the lentils have fallen apart and the carrots are completely cooked.',
       'After the soup has cooked and the lentils are tender, blend the soup either in a blender or simply use a hand blender to reach the consistency you desire. Taste for seasoning and add more salt if necessary.',
-      'Serve with crushed-up crackers, torn up bread, or something else to add some extra thickness. You could also use a traditional thickener (like cornstarch or flour), but I prefer to add crackers for some texture and saltiness. Makes great leftovers, stays good in the fridge for about a week.'
+      'Serve with crushed-up crackers, torn up bread, or something else to add some extra thickness. You could also use a traditional thickener (like cornstarch or flour), but I prefer to add crackers for some texture and saltiness. Makes great leftovers, stays good in the fridge for 3 to 4 days.'
     ],
     tips: ['taste and adjust salt and spice to your pan.'],
     seed: 6826,

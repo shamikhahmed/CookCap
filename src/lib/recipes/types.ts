@@ -109,6 +109,8 @@ export interface Recipe {
   heroSeed: number;
   /** True when macros were hand-checked; UI should hint "estimated" when false/absent. */
   macrosVerified?: boolean;
+  /** Set at load when stated calories did not fit the macros and were worked out from them. */
+  caloriesFromMacros?: boolean;
   dietTags?: (
     | 'vegetarian'
     | 'vegan'

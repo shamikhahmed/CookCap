@@ -1729,7 +1729,7 @@ export const FILL_RECIPES: Recipe[] = [
     protein: 12,
     carbs: 62,
     fat: 18,
-    tags: ['savory', 'vegetarian', 'crowd'],
+    tags: ['savory', 'crowd'],
     allergens: ['dairy'],
     ing: [
         [4, '', 'large potatoes'],

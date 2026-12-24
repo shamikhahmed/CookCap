@@ -20,7 +20,7 @@ import { AppearanceProvider } from '@/components/app/Appearance';
 import { GuestProvider, isGuestActive } from '@/components/app/GuestMode';
 import { buildLeaves, type Leaf } from '@/lib/book/pages';
 import { compressImageFile } from '@/lib/media/compress';
-import { RECIPES } from '@/lib/recipes/data';
+import { KNOWN_RECIPE_IDS } from '@/lib/recipes/data';
 import type { Recipe } from '@/lib/recipes/types';
 import type {
   DiaryEntry,
@@ -197,7 +197,7 @@ export function AppStore({ children }: { children: ReactNode }) {
       store.getCoverImage(),
     ])
       .then(async ([c, shop, profs, diaryRows, pantryRows, heroes, coverBlob]) => {
-        const keepIds = new Set([...RECIPES.map((recipe) => recipe.id), ...c.map((recipe) => recipe.id)]);
+        const keepIds = new Set([...KNOWN_RECIPE_IDS, ...c.map((recipe) => recipe.id)]);
         const { favorites: cleanedFavorites, recent: cleanedRecent } =
           await store.scrubOrphanUserData(keepIds);
         setFavorites(new Set(cleanedFavorites));

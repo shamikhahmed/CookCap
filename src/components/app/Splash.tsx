@@ -5,7 +5,6 @@ import { motion, AnimatePresence, useReducedMotion } from 'motion/react';
 import { useApp } from '@/components/app/AppStore';
 import { PRODUCT_NAME } from '@/lib/edition';
 import { splashTransition } from '@/lib/motion';
-import { APP_VERSION } from '@/lib/version';
 
 const MAX_AFTER_READY_MS = 1000;
 const MIN_HOLD_MS = 280;
@@ -89,23 +88,17 @@ export function Splash() {
       {show && (
         <motion.div
           data-splash=""
-          className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[color:var(--desk,var(--color-paper-sunk))]"
+          className="cap-poster cap-poster--fixed cap-poster--splash"
           initial={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={splashTransition(reduce)}
           aria-hidden={!show}
         >
-          <motion.p
-            className="font-serif text-3xl font-semibold italic tracking-tight text-[color:var(--color-ink)]"
-            initial={reduce ? false : { opacity: 0.92, scale: 0.98 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={splashTransition(reduce)}
-          >
-            {PRODUCT_NAME}
-          </motion.p>
-          <p className="mt-2 text-xs uppercase tracking-[0.28em] text-[color:var(--color-ink-faint)]">
-            v{APP_VERSION}
-          </p>
+          {/* eslint-disable-next-line @next/next/no-img-element -- static export, one fixed picture */}
+          <img className="cap-poster__art" src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/assets/welcome.webp`} alt="" width={900} height={1440} />
+          <div className="cap-poster__copy">
+            <p className="cap-poster__line">{PRODUCT_NAME}</p>
+          </div>
         </motion.div>
       )}
     </AnimatePresence>

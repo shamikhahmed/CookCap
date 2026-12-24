@@ -99,30 +99,22 @@ export function OnboardingFlow({
 
           <div className="relative z-10 mx-auto flex w-full max-w-md flex-1 flex-col justify-center px-6 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
             {step === 'welcome' && (
-              <div>
-                <h1
-                  id={titleId}
-                  className="font-serif text-3xl font-semibold leading-tight text-[color:var(--color-ink)] text-balance sm:text-4xl"
-                >
-                  A living family cookbook
-                </h1>
-                <p className="mt-3 text-sm leading-relaxed text-[color:var(--color-ink-soft)]">
-                  {PRODUCT_TAGLINE}
-                </p>
-                <button
-                  type="button"
-                  onClick={submitWelcome}
-                  className="mt-8 min-h-11 w-full rounded-xl bg-[color:var(--color-accent)] px-4 py-3 font-medium text-white"
-                >
-                  Begin
-                </button>
-                <button
-                  type="button"
-                  onClick={setupLater}
-                  className="mt-2 min-h-11 w-full rounded-xl px-4 py-2 text-sm font-semibold text-[color:var(--color-ink-soft)]"
-                >
-                  Set up later
-                </button>
+              <div className="cap-poster cap-poster--fixed">
+                {/* eslint-disable-next-line @next/next/no-img-element -- static export, one fixed picture */}
+                <img className="cap-poster__art" src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/assets/welcome.webp`} alt="" width={900} height={1440} />
+                <div className="cap-poster__copy">
+                  <p className="cap-poster__name">{PRODUCT_NAME}</p>
+                  <h1 id={titleId} className="cap-poster__line">
+                    A living family cookbook
+                  </h1>
+                  <p className="cap-poster__sub">{PRODUCT_TAGLINE}</p>
+                  <button type="button" onClick={submitWelcome} className="cap-poster__go">
+                    Begin
+                  </button>
+                  <button type="button" onClick={setupLater} className="cap-poster__alt">
+                    Set up later
+                  </button>
+                </div>
               </div>
             )}
 

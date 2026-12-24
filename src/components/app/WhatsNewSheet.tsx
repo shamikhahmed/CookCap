@@ -8,6 +8,11 @@ import { fadeTransition } from '@/lib/motion';
 const KEY = 'cookcap-whats-new';
 
 const NOTES: Record<string, string[]> = {
+  '3.8.0': [
+    'Allergy warnings now read every ingredient list, not only the tags',
+    'Calories match the food: hundreds of recipes corrected',
+    'A new cover, and calmer screens throughout',
+  ],
   '3.7.8': [
     'The cookbook opens even with no connection',
     'Chapter tabs are easier to read',

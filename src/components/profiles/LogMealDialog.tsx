@@ -6,9 +6,9 @@ import { useApp } from '@/components/app/AppStore';
 import { Icon } from '@/components/ui/Icon';
 import { motionReduce, useDialogA11y } from '@/lib/a11y/dialog';
 import {
-  applyHealthier,
+  hasHealthierSwaps,
+  mealMacros,
   NUTRITION_DISCLAIMER,
-  scaleMacros,
 } from '@/lib/profiles/nutrition';
 import type { MealSlot } from '@/lib/profiles/types';
 
@@ -48,8 +48,9 @@ export function LogMealDialog({
   const panelRef = useRef<HTMLElement>(null);
 
   const recipe = recipeMap[recipeId];
+  const healthy = healthierOn && !!recipe && hasHealthierSwaps(recipe);
   const [meal, setMeal] = useState<MealSlot>('dinner');
-  const [servings, setServings] = useState(recipe?.servings ?? 2);
+  const [servings, setServings] = useState(1);
   const [profileId, setProfileId] = useState(activeProfile?.id ?? '');
   const [date, setDate] = useState(todayIso);
   const [saving, setSaving] = useState(false);
@@ -57,27 +58,18 @@ export function LogMealDialog({
   useEffect(() => {
     if (!open) return;
     setMeal('dinner');
-    setServings(recipe?.servings ?? 2);
+    setServings(1);
     setProfileId(activeProfile?.id ?? profiles[0]?.id ?? '');
     setDate(todayIso());
     setSaving(false);
-  }, [open, recipe?.servings, activeProfile?.id, profiles]);
+  }, [open, activeProfile?.id, profiles]);
 
   useDialogA11y(open, onClose, panelRef);
 
   const preview = useMemo(() => {
     if (!recipe) return null;
-    const scaled = scaleMacros(recipe.nutrition, servings, recipe.servings);
-    if (!healthierOn) return scaled;
-    const h = applyHealthier(scaled);
-    return {
-      ...scaled,
-      calories: h.calories,
-      protein: h.protein,
-      carbs: h.carbs,
-      fat: h.fat,
-    };
-  }, [recipe, servings, healthierOn]);
+    return mealMacros(recipe, servings, healthy);
+  }, [recipe, servings, healthy]);
 
   const save = useCallback(async () => {
     if (!recipe || !profileId || !preview) return;
@@ -93,13 +85,13 @@ export function LogMealDialog({
         protein: preview.protein,
         carbs: preview.carbs,
         fat: preview.fat,
-        healthier: healthierOn || undefined,
+        healthier: healthy || undefined,
       });
       onClose();
     } finally {
       setSaving(false);
     }
-  }, [recipe, profileId, preview, logMeal, servings, meal, date, healthierOn, onClose]);
+  }, [recipe, profileId, preview, logMeal, servings, meal, date, healthy, onClose]);
 
   return (
     <AnimatePresence>
@@ -222,7 +214,7 @@ export function LogMealDialog({
                   {preview && (
                     <div className="rounded-xl bg-[color:var(--color-paper-sunk)] p-3 text-sm text-[color:var(--color-ink-soft)]">
                       <p className="mb-1 text-xs uppercase tracking-wide text-[color:var(--color-ink-faint)]">
-                        Preview {healthierOn ? '(healthier estimate)' : ''}
+                        Preview {healthy ? '(healthier estimate)' : ''}
                       </p>
                       <p className="tabular-nums">
                         {preview.calories} kcal · {preview.protein} g protein · {preview.carbs} g
