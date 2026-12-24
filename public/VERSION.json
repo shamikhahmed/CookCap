@@ -1,7 +1,7 @@
 {
   "name": "CookCap",
-  "version": "3.8.1",
-  "swCache": "cookcap-v379",
+  "version": "3.8.3",
+  "swCache": "cookcap-v381",
   "updated": "2026-12-24",
   "notes": "Offline shell precaches JS/CSS; sheets above page bar; cover AA"
 }

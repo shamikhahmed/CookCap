@@ -1,6 +1,6 @@
 {
   "name": "cookcap",
-  "version": "3.8.2",
+  "version": "3.8.3",
   "private": true,
   "description": "CookCap — heirloom family cookbook Progressive Web App (Cap family).",
   "scripts": {

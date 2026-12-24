@@ -1,3 +1,7 @@
+## [3.8.3] — 2026-12-24
+
+- The version shown in About is the version you are running. The build now stops if the files disagree.
+
 ## [3.8.2] — 2026-12-24
 
 - CookCap now opens without internet after a single visit. Before, some parts were saved only on the second visit, and losing the connection early showed an error page.
